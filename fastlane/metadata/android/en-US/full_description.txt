@@ -1,0 +1,27 @@
+Capiqlo Gallery is a personal photo gallery for Android. It finds a photo from a description, reads the text in your photos, groups the photos of each person together, and cuts a person out of a photo. All of this work happens on your phone. Your photos, your faces and your index never leave it.
+
+<b>Smart features, on your phone</b>
+<ul>
+<li>Search by description: "cat on a sofa", "receipt", "beach at sunset".</li>
+<li>Search by the words in photos and videos, and select and copy text in a photo.</li>
+<li>People: the photos of each person together. Name, merge and hide people.</li>
+<li>Subtitles for the speech in your videos.</li>
+<li>Cutout: touch and hold a person or an object to copy, share or save it.</li>
+</ul>
+
+<b>A full gallery</b>
+<ul>
+<li>Your folders as albums, Favorites, Recently Deleted and Hidden, with optional encryption.</li>
+<li>Photo editor (crop, straighten, light, filters) and video editor (trim, turn, mute).</li>
+<li>JPEG XL, AVIF, HEIC and Ultra HDR photos.</li>
+<li>Backup of your settings and photos to a folder or your own server, with optional encryption.</li>
+<li>Layouts for tablets, foldables and desktop mode, and keyboard shortcuts.</li>
+<li>Two looks: Liquid Glass and Material 3 Expressive.</li>
+</ul>
+
+<b>Private</b>
+<ul>
+<li>No account, no cloud, no ads, no analytics and no tracking.</li>
+<li>After the one-time model download, the smart features work without the internet.</li>
+<li>Everything stays on your device.</li>
+</ul>

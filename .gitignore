@@ -1,0 +1,20 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+*.keystore
+*.jks
+AGENTS.md
+CLAUDE.md
+DESIGN.md
+PRODUCT.md
+ROADMAP.md
+FEATURES.md
+
+# Native build intermediates (CMake) and Python caches
+app/.cxx/
+__pycache__/

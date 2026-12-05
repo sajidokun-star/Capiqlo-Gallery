@@ -1,0 +1,1816 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Capiqlo Gallery's text. Translations live in values-<language>/strings.xml; keep placeholders (%1$s, %2$d) and plural forms as they are.
+-->
+<resources>
+    <string name="app_name" translatable="false">Capiqlo Gallery</string>
+
+    <!-- ===== Words used across many screens ===== -->
+    <string name="common_cancel">Cancel</string>
+    <string name="common_done">Done</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_share">Share</string>
+    <string name="common_copy">Copy</string>
+    <string name="common_copied">Copied</string>
+    <string name="common_rename">Rename</string>
+    <string name="common_remove">Remove</string>
+    <string name="common_save">Save</string>
+    <string name="common_back">Back</string>
+    <string name="common_open">Open</string>
+    <string name="common_search">Search</string>
+    <string name="common_select_all">Select All</string>
+    <string name="common_settings">Settings</string>
+    <string name="common_details">Details</string>
+    <string name="common_hide">Hide</string>
+    <string name="common_unhide">Unhide</string>
+    <string name="common_restore">Restore</string>
+    <string name="common_favorite">Favorite</string>
+    <string name="common_unfavorite">Unfavorite</string>
+    <string name="common_continue">Continue</string>
+    <string name="common_next">Next</string>
+    <string name="common_not_now">Not Now</string>
+    <string name="common_download">Download</string>
+    <string name="common_install">Install</string>
+    <string name="common_update">Update</string>
+    <string name="common_retry">Retry</string>
+    <string name="common_allow">Allow</string>
+    <string name="common_on">On</string>
+    <string name="common_off">Off</string>
+
+    <!-- ===== Library, Collections, albums, search, selection, people ===== -->
+    <!-- Search -->
+    <string name="main_people">People</string>
+    <string name="main_albums">Albums</string>
+    <string name="main_add_name">Add Name</string>
+    <string name="main_search_looking_inside">Looking inside photos…</string>
+    <plurals name="main_search_results">
+        <item quantity="one">%1$,d Result</item>
+        <item quantity="other">%1$,d Results</item>
+    </plurals>
+    <string name="main_search_show_less">Show Less</string>
+    <string name="main_search_see_all">See All</string>
+    <string name="main_search_order_best">Best Match</string>
+    <string name="main_search_no_results_hint">Try describing what\'s in the photo, like “cat on a sofa” (with Smart Features in Settings), or a file name, a folder, a month or a year.</string>
+    <string name="main_search_recent">Recent</string>
+    <string name="main_search_clear">Clear</string>
+    <string name="main_search_from_your_photos">From your photos</string>
+    <string name="main_search_try">Try</string>
+    <string name="main_search_field_hint">Files, folders, months, years…</string>
+
+    <!-- People -->
+    <string name="main_merge_with_name">Merge with %1$s?</string>
+    <string name="main_merge_proposal_message">You already have someone named %1$s. If this is them, merge to see all %2$s as one person.</string>
+    <plurals name="main_merge_photo_count">
+        <item quantity="one">%1$,d photo</item>
+        <item quantity="other">%1$,d photos</item>
+    </plurals>
+    <string name="main_merge">Merge</string>
+    <string name="main_keep_separate">Keep Separate</string>
+    <plurals name="main_person_photo_count">
+        <item quantity="one">%1$,d photos</item>
+        <item quantity="other">%1$,d photos</item>
+    </plurals>
+
+    <!-- Selection -->
+    <string name="main_deselect_all">Deselect All</string>
+    <string name="main_cancel_selection">Cancel selection</string>
+    <string name="main_delete_permanently">Delete permanently</string>
+    <string name="main_more">More</string>
+    <string name="main_delete_forever">Delete forever</string>
+    <string name="main_selected">Selected</string>
+
+    <!-- Album picker -->
+    <string name="main_new_album_ellipsis">New Album…</string>
+    <string name="main_album_name_hint">Album name</string>
+    <string name="main_create">Create</string>
+
+    <!-- Collections -->
+    <string name="main_utilities">Utilities</string>
+    <string name="main_hidden_locked">Locked</string>
+    <string name="main_hidden_set_up">Set Up</string>
+    <string name="main_album_empty">Empty</string>
+    <string name="main_pinned">Pinned</string>
+    <plurals name="main_hero_photos">
+        <item quantity="one">%1$,d Photo</item>
+        <item quantity="other">%1$,d Photos</item>
+    </plurals>
+    <plurals name="main_hero_videos">
+        <item quantity="one">%1$,d Video</item>
+        <item quantity="other">%1$,d Videos</item>
+    </plurals>
+    <string name="main_list_separator">", "</string>
+
+    <!-- Tabs and Library -->
+    <string name="main_library">Library</string>
+    <string name="main_collections">Collections</string>
+    <string name="main_tabs">Tabs</string>
+    <string name="main_zoom_years">Years</string>
+    <string name="main_zoom_months">Months</string>
+    <string name="main_zoom_all">All</string>
+    <plurals name="main_item_count">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+    <string name="main_section_none">None</string>
+    <string name="main_section_months">Months</string>
+    <string name="main_section_days">Days</string>
+    <string name="main_today">Today</string>
+    <string name="main_yesterday">Yesterday</string>
+    <string name="main_no_photos_or_videos">No photos or videos</string>
+    <string name="main_badge_raw">RAW</string>
+    <string name="main_badge_gif">GIF</string>
+    <string name="main_view_filter">Filter</string>
+    <string name="main_view_sort">Sort</string>
+    <string name="main_view_grid">Grid</string>
+    <string name="main_view_square">Square</string>
+    <string name="main_view_aspect_ratio">Aspect Ratio</string>
+    <string name="main_view_mosaic">Mosaic</string>
+
+    <!-- App lock and picker -->
+    <string name="main_unlock_capiqlo">Unlock Capiqlo</string>
+    <string name="main_pick_choose_photos">Choose Photos</string>
+    <string name="main_pick_choose_a_photo">Choose a Photo</string>
+    <string name="main_pick_choose_videos">Choose Videos</string>
+    <string name="main_pick_choose_a_video">Choose a Video</string>
+    <string name="main_pick_choose_items">Choose Items</string>
+    <string name="main_pick_choose_an_item">Choose an Item</string>
+
+    <!-- Main scaffold: backup and favorites import -->
+    <string name="main_favorites_import_bad_file">That isn\'t a Fossify or Aves favorites file</string>
+    <plurals name="main_favorites_import_none">
+        <item quantity="one">None of its %1$d favorites are on this phone</item>
+        <item quantity="other">None of its %1$d favorites are on this phone</item>
+    </plurals>
+    <plurals name="main_favorites_import_already">
+        <item quantity="one">All %1$d are already favorites</item>
+        <item quantity="other">All %1$d are already favorites</item>
+    </plurals>
+    <string name="main_favorites_import_found">Found %1$d of %2$d; marking %3$d as favorites</string>
+    <string name="main_settings_exported">Settings exported</string>
+    <string name="main_backup_save_failed">Couldn\'t save the backup</string>
+    <string name="main_backup_bad_file">That isn\'t a Capiqlo backup</string>
+    <string name="main_settings_restored">Settings restored</string>
+
+    <!-- Main scaffold: hiding and unhiding -->
+    <string name="main_all_files_title">Hiding needs All files access</string>
+    <string name="main_all_files_message">Android\'s media index skips hidden photos on purpose, so Capiqlo has to work with storage directly to hide and show them. Nothing ever leaves your phone.</string>
+    <string name="main_open_settings">Open Settings</string>
+    <string name="main_reset_lock_title">Reset Hidden lock?</string>
+    <string name="main_reset_lock_message">Your phone has no screen lock, so anyone holding it could do this. Hidden photos stay hidden; you\'ll set a new lock next.</string>
+    <string name="main_reset">Reset</string>
+    <string name="main_unhidden">Unhidden</string>
+    <string name="main_unhide_failed_count">Couldn\'t unhide %1$d</string>
+    <string name="main_unhide_failed">Couldn\'t unhide</string>
+    <string name="main_unhide_dot_folder">“%1$s” is hidden by its dot-name; rename that folder in a file manager to unhide it</string>
+    <string name="main_unhide_folder_title">Unhide “%1$s”?</string>
+    <plurals name="main_unhide_folders_title">
+        <item quantity="one">Unhide %1$d folders?</item>
+        <item quantity="other">Unhide %1$d folders?</item>
+    </plurals>
+    <plurals name="main_unhide_folders_message">
+        <item quantity="one">These are hidden as whole folders, so all %1$d items in them show up again in Capiqlo\'s library and in other gallery apps.</item>
+        <item quantity="other">These are hidden as whole folders, so all %1$d items in them show up again in Capiqlo\'s library and in other gallery apps.</item>
+    </plurals>
+    <string name="main_hidden_encrypted_find">Hidden and encrypted. Find it in Collections → Hidden</string>
+    <string name="main_hidden_find">Hidden. Find it in Collections → Hidden</string>
+    <string name="main_hidden_and_encrypted">Hidden and encrypted</string>
+    <string name="main_hid_n_of">Hid %1$d of %2$d</string>
+    <string name="main_hide_some_folders_failed">Couldn\'t hide some folders</string>
+    <string name="main_hide_folder_title">Hide “%1$s”?</string>
+    <plurals name="main_hide_folders_title">
+        <item quantity="one">Hide %1$d folders?</item>
+        <item quantity="other">Hide %1$d folders?</item>
+    </plurals>
+    <plurals name="main_hide_folder_encrypt_message">
+        <item quantity="one">All %1$d items in it will be encrypted into Capiqlo\'s vault: no other app can see them. They\'ll be in Collections → Hidden.</item>
+        <item quantity="other">All %1$d items in it will be encrypted into Capiqlo\'s vault: no other app can see them. They\'ll be in Collections → Hidden.</item>
+    </plurals>
+    <plurals name="main_hide_folders_encrypt_message">
+        <item quantity="one">All %1$d items in them will be encrypted into Capiqlo\'s vault: no other app can see them. They\'ll be in Collections → Hidden.</item>
+        <item quantity="other">All %1$d items in them will be encrypted into Capiqlo\'s vault: no other app can see them. They\'ll be in Collections → Hidden.</item>
+    </plurals>
+    <plurals name="main_hide_folder_message">
+        <item quantity="one">All %1$d items in it will be hidden from Capiqlo\'s library and from apps that use Android\'s media index, like Google Photos. File managers, and galleries that look at storage directly, can still see them. They\'ll be in Collections → Hidden.</item>
+        <item quantity="other">All %1$d items in it will be hidden from Capiqlo\'s library and from apps that use Android\'s media index, like Google Photos. File managers, and galleries that look at storage directly, can still see them. They\'ll be in Collections → Hidden.</item>
+    </plurals>
+    <plurals name="main_hide_folders_message">
+        <item quantity="one">All %1$d items in them will be hidden from Capiqlo\'s library and from apps that use Android\'s media index, like Google Photos. File managers, and galleries that look at storage directly, can still see them. They\'ll be in Collections → Hidden.</item>
+        <item quantity="other">All %1$d items in them will be hidden from Capiqlo\'s library and from apps that use Android\'s media index, like Google Photos. File managers, and galleries that look at storage directly, can still see them. They\'ll be in Collections → Hidden.</item>
+    </plurals>
+
+    <!-- Main scaffold: Encrypt Hidden -->
+    <string name="main_vault_wrong_lock">This vault was made with a different Capiqlo lock; enter that one to open it</string>
+    <string name="main_vault_partial_encrypt">%1$d done, %2$d couldn\'t be encrypted and stayed as they were</string>
+    <string name="main_vault_partial_decrypt">%1$d done, %2$d couldn\'t be decrypted and stayed as they were</string>
+    <string name="main_encrypt_hidden_on">Encrypt Hidden is on</string>
+    <plurals name="main_encrypted_items">
+        <item quantity="one">Encrypted %1$d hidden items</item>
+        <item quantity="other">Encrypted %1$d hidden items</item>
+    </plurals>
+    <plurals name="main_decrypted_items">
+        <item quantity="one">Decrypted %1$d items; they\'re hidden the usual way again</item>
+        <item quantity="other">Decrypted %1$d items; they\'re hidden the usual way again</item>
+    </plurals>
+
+    <!-- Main scaffold: deleting from Hidden, excluding folders -->
+    <string name="main_delete_this_item">Delete this item?</string>
+    <plurals name="main_delete_items_title">
+        <item quantity="one">Delete %1$d items?</item>
+        <item quantity="other">Delete %1$d items?</item>
+    </plurals>
+    <string name="main_delete_hidden_message">Hidden items can\'t go to Recently Deleted, so this is permanent.</string>
+    <string name="main_deleted">Deleted</string>
+    <string name="main_delete_failed">Couldn\'t delete %1$d of %2$d</string>
+    <string name="main_metadata_changed">Changed %1$s</string>
+    <string name="main_metadata_removed">Removed %1$s</string>
+    <string name="main_metadata_failed">Couldn\'t change %1$s</string>
+    <string name="main_excluded_name">Excluded “%1$s”. Undo in Settings → Excluded folders</string>
+    <plurals name="main_excluded_folders">
+        <item quantity="one">Excluded %1$d folders. Undo in Settings → Excluded folders</item>
+        <item quantity="other">Excluded %1$d folders. Undo in Settings → Excluded folders</item>
+    </plurals>
+
+    <!-- Main scaffold: files -->
+    <string name="main_rotating">Rotating…</string>
+    <string name="main_rotate_failed">Couldn\'t rotate %1$d of %2$d</string>
+
+    <!-- Main scaffold: people -->
+    <string name="main_merge_with_ellipsis">Merge with…</string>
+    <string name="main_select_people">Select People</string>
+    <plurals name="main_n_selected">
+        <item quantity="one">%1$d Selected</item>
+        <item quantity="other">%1$d Selected</item>
+    </plurals>
+    <string name="main_this_person">this person</string>
+    <string name="main_the_person_you_chose">the person you chose</string>
+    <string name="main_merge_people_title">Merge People?</string>
+    <string name="main_merge_people_message_named">Photos of %1$s and %2$s will show as one person, named %3$s.</string>
+    <string name="main_merge_people_message">Photos of %1$s and %2$s will show as one person.</string>
+
+    <!-- Main scaffold: settings actions -->
+    <string name="main_biometrics_missing">Add a fingerprint or face in your phone\'s settings first</string>
+    <string name="main_lock_needed_for_encrypt">Set up a Capiqlo lock first (Privacy → Set Up Capiqlo Lock)</string>
+    <string name="main_encrypt_hidden_title">Encrypt Hidden?</string>
+    <plurals name="main_encrypt_hidden_message_count">
+        <item quantity="one">%1$d hidden items move into an encrypted vault that no other app or file manager can read (excluded folders stay as they are). It stays on your storage, so it survives uninstalling Capiqlo; your Capiqlo lock opens it again.\n\nIf you uninstall Capiqlo and forget your lock, these files can\'t be recovered by anyone. A password is safer than a short PIN.</item>
+        <item quantity="other">%1$d hidden items move into an encrypted vault that no other app or file manager can read (excluded folders stay as they are). It stays on your storage, so it survives uninstalling Capiqlo; your Capiqlo lock opens it again.\n\nIf you uninstall Capiqlo and forget your lock, these files can\'t be recovered by anyone. A password is safer than a short PIN.</item>
+    </plurals>
+    <string name="main_encrypt_hidden_message_all">Everything in Hidden moves into an encrypted vault that no other app or file manager can read (excluded folders stay as they are). It stays on your storage, so it survives uninstalling Capiqlo; your Capiqlo lock opens it again.\n\nIf you uninstall Capiqlo and forget your lock, these files can\'t be recovered by anyone. A password is safer than a short PIN.</string>
+    <string name="main_encrypt">Encrypt</string>
+    <string name="main_decrypt_hidden_title">Stop encrypting Hidden?</string>
+    <string name="main_decrypt_hidden_message">Everything in the vault is decrypted back to where it was, hidden the usual way: out of your library, but visible to file managers and some galleries.</string>
+    <string name="main_decrypt">Decrypt</string>
+    <string name="main_import_settings_title">Import settings?</string>
+    <string name="main_import_settings_message">Your current settings, album arrangement and exclusions are replaced by the backup\'s. Favorites in it are added to yours.</string>
+    <string name="main_import">Import</string>
+
+    <!-- Main scaffold: pages and top buttons -->
+    <string name="main_hidden">Hidden</string>
+    <string name="main_album_empty_hint">This album is empty.\nAdd photos with ⋯ → Move to Album or Copy to Album.</string>
+    <string name="main_empty_trash">Empty</string>
+    <string name="main_empty_trash_title">Empty Recently Deleted?</string>
+    <string name="main_empty_trash_message_one">This item will be deleted forever.</string>
+    <plurals name="main_empty_trash_message">
+        <item quantity="one">All %1$d items will be deleted forever.</item>
+        <item quantity="other">All %1$d items will be deleted forever.</item>
+    </plurals>
+    <string name="main_delete_forever_title_case">Delete Forever</string>
+    <plurals name="main_trash_message">
+        <item quantity="one">It stays in Recently Deleted for 30 days.</item>
+        <item quantity="other">They stay in Recently Deleted for 30 days.</item>
+    </plurals>
+    <plurals name="main_delete_forever_message">
+        <item quantity="one">%1$d item will be deleted forever.</item>
+        <item quantity="other">%1$d items will be deleted forever.</item>
+    </plurals>
+    <string name="main_pick_add_count">Add %1$d</string>
+    <string name="main_view_options">View options</string>
+    <string name="main_album_options">Album options</string>
+    <string name="main_people_options">People options</string>
+    <string name="main_people_circles">Circles</string>
+    <string name="main_people_squares">Squares</string>
+    <string name="main_show_hidden_people">Show Hidden People</string>
+    <string name="main_person_options">Person options</string>
+    <string name="main_add_name_ellipsis">Add Name…</string>
+    <string name="main_rename_ellipsis">Rename…</string>
+    <string name="main_unhide_person">Unhide Person</string>
+    <string name="main_hide_person">Hide Person</string>
+
+    <!-- Main scaffold: people selection -->
+    <string name="main_merge_select_two">Select two or more people to merge</string>
+    <plurals name="main_merge_people_count_title">
+        <item quantity="one">Merge %1$d People?</item>
+        <item quantity="other">Merge %1$d People?</item>
+    </plurals>
+    <string name="main_merge_many_message">Their photos will show as one person.</string>
+    <string name="main_merge_many_message_named">Their photos will show as one person, named %1$s.</string>
+    <string name="main_merge_many_message_named_others">Their photos will show as one person, named %1$s. The other names (%2$s) go.</string>
+
+    <!-- Main scaffold: selection menu -->
+    <string name="main_exclude_folder">Exclude Folder</string>
+    <string name="main_exclude_folders">Exclude Folders</string>
+    <string name="main_hide_folder">Hide Folder</string>
+    <string name="main_hide_folders">Hide Folders</string>
+    <string name="main_rename_album_ellipsis">Rename Album…</string>
+    <string name="main_unpin">Unpin</string>
+    <string name="main_pin_to_top">Pin to Top</string>
+    <string name="main_reset_cover">Reset Cover</string>
+    <string name="main_move_to_album_ellipsis">Move to Album…</string>
+    <string name="main_copy_to_album_ellipsis">Copy to Album…</string>
+    <string name="main_adjust_date_time_ellipsis">Adjust Date &amp; Time…</string>
+    <string name="main_resize_or_convert_ellipsis">Resize or Convert…</string>
+    <string name="main_slideshow">Slideshow</string>
+
+    <!-- Main scaffold: viewer callbacks and album picker -->
+    <string name="main_album_cover_updated">Album cover updated</string>
+    <string name="main_cover_updated">Cover updated</string>
+    <string name="main_make_person_cover">Make Person Cover</string>
+    <string name="main_make_album_cover">Make Album Cover</string>
+    <string name="main_removed_from">Removed from %1$s</string>
+    <string name="main_move_to_album">Move to Album</string>
+    <string name="main_copy_to_album">Copy to Album</string>
+
+    <!-- Main scaffold: lock, dialogs -->
+    <string name="main_app_lock_on">App Lock is on</string>
+    <string name="main_lock_changed">Capiqlo lock changed</string>
+    <string name="main_hf_token_title">Hugging Face Token</string>
+    <string name="main_renamed_to">Renamed to %1$s</string>
+    <string name="main_rename_failed">Couldn\'t rename: that name may already be taken</string>
+    <string name="main_new_album">New Album</string>
+    <string name="main_rename_album">Rename Album</string>
+    <string name="main_album_exists">There\'s already an album called “%1$s”</string>
+    <string name="main_album_exists_there">There\'s already an album called “%1$s” there</string>
+    <string name="main_rename_album_needs_access">Couldn\'t rename “%1$s”: that folder needs All files access (Settings → Permissions)</string>
+    <string name="main_rename_album_partial">Renamed %1$d of %2$d; %3$d couldn\'t move</string>
+
+    <!-- Main scaffold: resize and dates -->
+    <plurals name="main_saving_copies">
+        <item quantity="one">Saving %1$d copies…</item>
+        <item quantity="other">Saving %1$d copies…</item>
+    </plurals>
+    <string name="main_save_copy_failed">Couldn\'t save the copy</string>
+    <string name="main_saved_n_of">Saved %1$d of %2$d</string>
+    <string name="main_saved_copy_in">Saved a copy in %1$s</string>
+    <plurals name="main_saved_copies_in">
+        <item quantity="one">Saved %1$d copies in %2$s</item>
+        <item quantity="other">Saved %1$d copies in %2$s</item>
+    </plurals>
+    <plurals name="main_saved_copies">
+        <item quantity="one">Saved %1$d copies</item>
+        <item quantity="other">Saved %1$d copies</item>
+    </plurals>
+    <string name="main_date_changed">Date changed</string>
+    <string name="main_dates_changed">Dates changed</string>
+    <string name="main_dates_changed_needs_access">Changed %1$d of %2$d: videos and GIFs need All files access (Settings → Permissions)</string>
+    <string name="main_dates_changed_heic">Changed %1$d of %2$d: HEIC and AVIF photos can\'t store a new date</string>
+
+    <!-- Main scaffold: copy and move -->
+    <string name="main_file_already_in">Already in %1$s</string>
+    <plurals name="main_file_moved">
+        <item quantity="one">Moved %1$d item to %2$s</item>
+        <item quantity="other">Moved %1$d items to %2$s</item>
+    </plurals>
+    <plurals name="main_file_copied">
+        <item quantity="one">Copied %1$d item to %2$s</item>
+        <item quantity="other">Copied %1$d items to %2$s</item>
+    </plurals>
+    <string name="main_file_move_needs_access">Couldn\'t move into %1$s: that folder needs All files access (Settings → Permissions)</string>
+    <string name="main_file_copy_needs_access">Couldn\'t copy into %1$s: that folder needs All files access (Settings → Permissions)</string>
+    <string name="main_file_move_failed">Couldn\'t move to %1$s</string>
+    <string name="main_file_copy_failed">Couldn\'t copy to %1$s</string>
+    <plurals name="main_file_moved_some_need_access">
+        <item quantity="one">Moved %1$d item to %2$s; %3$d need All files access (Settings → Permissions)</item>
+        <item quantity="other">Moved %1$d items to %2$s; %3$d need All files access (Settings → Permissions)</item>
+    </plurals>
+    <plurals name="main_file_copied_some_need_access">
+        <item quantity="one">Copied %1$d item to %2$s; %3$d need All files access (Settings → Permissions)</item>
+        <item quantity="other">Copied %1$d items to %2$s; %3$d need All files access (Settings → Permissions)</item>
+    </plurals>
+    <plurals name="main_file_moved_some_failed">
+        <item quantity="one">Moved %1$d item to %2$s; %3$d failed</item>
+        <item quantity="other">Moved %1$d items to %2$s; %3$d failed</item>
+    </plurals>
+    <plurals name="main_file_copied_some_failed">
+        <item quantity="one">Copied %1$d item to %2$s; %3$d failed</item>
+        <item quantity="other">Copied %1$d items to %2$s; %3$d failed</item>
+    </plurals>
+
+    <!-- Titles while selecting or picking -->
+    <string name="main_not_person">Not %1$s</string>
+    <string name="main_not_this_person">Not This Person</string>
+    <string name="main_select_albums">Select Albums</string>
+    <string name="main_select_folders">Select Folders</string>
+    <plurals name="main_albums_selected">
+        <item quantity="one">%1$d Album Selected</item>
+        <item quantity="other">%1$d Albums Selected</item>
+    </plurals>
+    <plurals name="main_folders_selected">
+        <item quantity="one">%1$d Folder Selected</item>
+        <item quantity="other">%1$d Folders Selected</item>
+    </plurals>
+    <string name="main_select_items">Select Items</string>
+    <plurals name="main_photos_selected">
+        <item quantity="one">%1$d Photo Selected</item>
+        <item quantity="other">%1$d Photos Selected</item>
+    </plurals>
+    <plurals name="main_videos_selected">
+        <item quantity="one">%1$d Video Selected</item>
+        <item quantity="other">%1$d Videos Selected</item>
+    </plurals>
+    <plurals name="main_items_selected">
+        <item quantity="one">%1$d Item Selected</item>
+        <item quantity="other">%1$d Items Selected</item>
+    </plurals>
+
+    <!-- Permission screen -->
+    <string name="main_permission_message">Capiqlo needs access to your photos and videos. Everything stays on this device.</string>
+    <string name="main_allow_access">Allow access</string>
+
+    <!-- Search Details sections -->
+    <string name="main_search_section_names">Names, Folders and Dates</string>
+    <string name="main_search_section_captions">Captions</string>
+    <string name="main_search_section_text">Text in Photos</string>
+    <string name="main_search_section_smart">Smart Search</string>
+
+    <!-- ===== Settings ===== -->
+    <!-- Settings: category pages -->
+    <string name="settings_category_appearance">Appearance</string>
+    <string name="settings_category_library">Library</string>
+    <string name="settings_category_photos_videos">Photos &amp; Videos</string>
+    <string name="settings_category_privacy">Privacy &amp; Security</string>
+    <string name="settings_category_smart_features">Smart Features</string>
+    <!-- Settings → Backup → Capiqlo Backup -->
+    <string name="backup_title">Backup</string>
+    <string name="backup_footer">Backs up to a folder you choose: this phone, an SD card or USB drive, or any app that offers folders, like Google Drive, OneDrive, Nextcloud or a NAS app. The first backup copies everything; later ones only what changed.</string>
+    <string name="backup_set_up">Set Up Backup</string>
+    <string name="backup_folder">Backup Folder</string>
+    <string name="backup_encrypted">Encrypted</string>
+    <string name="backup_not_encrypted">Not encrypted</string>
+    <string name="backup_disconnect_title">Stop Backing Up Here?</string>
+    <string name="backup_disconnect_message">Capiqlo stops using this folder. The backups in it stay.</string>
+    <string name="backup_disconnect">Stop</string>
+    <string name="backup_item_settings">Settings and Favorites</string>
+    <string name="backup_item_captions">Captions</string>
+    <string name="backup_item_people">People</string>
+    <string name="backup_item_search">Search Index</string>
+    <string name="backup_item_text">Text Index</string>
+    <string name="backup_item_photos">Photos and Videos</string>
+    <string name="backup_item_hidden">Encrypted Hidden</string>
+    <string name="backup_item_edits">Photo Edits</string>
+    <string name="backup_step_photos">Restoring photos and videos…</string>
+    <string name="backup_step_hidden">Restoring Encrypted Hidden…</string>
+    <string name="backup_restore_hidden_locked">Encrypted Hidden wasn\'t restored (%1$d files): unlock Hidden first, then restore again, so Capiqlo can check they open with its password.</string>
+    <plurals name="backup_restore_hidden_other_key">
+        <item quantity="one">%d Encrypted Hidden file was left out: it belongs to a different vault and wouldn\'t open here.</item>
+        <item quantity="other">%d Encrypted Hidden files were left out: they belong to a different vault and wouldn\'t open here.</item>
+    </plurals>
+    <string name="backup_now">Back Up Now</string>
+    <string name="backup_last">Last backup %1$s</string>
+    <string name="backup_never">Not backed up yet</string>
+    <string name="backup_done">Backed up %1$s; %2$s of it new</string>
+    <string name="backup_failed">Backup failed: %1$s</string>
+    <string name="backup_failed_short">That didn\'t work</string>
+    <string name="backup_step_preparing">Preparing…</string>
+    <string name="backup_stopped">Backup stopped. The next one carries on where it ended.</string>
+    <string name="backup_pause">Pause</string>
+    <string name="backup_resume">Resume</string>
+    <string name="backup_stop">Stop</string>
+    <string name="backup_paused_at">Paused at %1$d%%</string>
+    <string name="backup_notification_channel">Backup</string>
+    <string name="backup_notification_title">Backing up</string>
+    <string name="backup_notification_paused">Backup paused</string>
+    <string name="backup_notification_progress">%1$s of %2$s</string>
+    <string name="backup_notification_done">Backup</string>
+    <string name="backup_notification_restoring">Restoring</string>
+    <string name="backup_notification_restore_paused">Restore paused</string>
+    <string name="backup_restore_stopped">Restore stopped. Capiqlo\'s data wasn\'t replaced; photos already put back stay.</string>
+    <string name="backup_restore_failed">Restore failed: %1$s</string>
+    <string name="backup_restore_ready">Restore ready. Open Capiqlo to finish.</string>
+    <string name="backup_config_unreadable">There\'s a Capiqlo backup here, but its settings file can\'t be read.</string>
+    <string name="backup_already_here">There\'s already a Capiqlo backup here.</string>
+    <string name="backup_where_title">Back Up To</string>
+    <string name="backup_where_folder">A Folder</string>
+    <string name="backup_where_folder_detail">On this phone, an SD card or USB drive, or an app that offers folders</string>
+    <string name="backup_where_server">A Server</string>
+    <string name="backup_where_server_detail">WebDAV (Nextcloud), S3 (Backblaze B2, Cloudflare R2), SFTP or SMB</string>
+    <string name="backup_server_title">Server</string>
+    <string name="backup_server_webdav_about">Nextcloud, ownCloud, a NAS or any WebDAV server.</string>
+    <string name="backup_server_s3_about">Amazon S3, Backblaze B2, Cloudflare R2, Wasabi, MinIO. Make the bucket first.</string>
+    <string name="backup_server_sftp_about">Any computer or NAS you can reach over SSH.</string>
+    <string name="backup_server_smb_about">A shared folder on a Windows PC or NAS.</string>
+    <string name="backup_server_url">Address (https://…)</string>
+    <string name="backup_server_user">User name</string>
+    <string name="backup_server_user_guest">User name (empty for guest)</string>
+    <string name="backup_server_folder">Folder (optional)</string>
+    <string name="backup_server_endpoint">Endpoint (empty for Amazon)</string>
+    <string name="backup_server_region">Region (optional)</string>
+    <string name="backup_server_access_key">Access key ID</string>
+    <string name="backup_server_secret_key">Secret access key</string>
+    <string name="backup_server_bucket">Bucket/folder</string>
+    <string name="backup_server_host">Server name or IP address</string>
+    <string name="backup_server_port">Port (optional)</string>
+    <string name="backup_server_share">Share/folder</string>
+    <string name="backup_server_connect">Connect</string>
+    <string name="backup_server_http_warning">http:// sends your password and backups without encryption. Use https:// if the server has it, and turn on backup encryption.</string>
+    <string name="backup_location_title">Backup Location</string>
+    <string name="backup_stop_here">Stop Backing Up Here</string>
+    <string name="backup_location_name_hint">Name (e.g. Home NAS)</string>
+    <string name="backup_server_use_key">Use a Key File…</string>
+    <string name="backup_server_key_chosen">Key: %1$s (tap to use a password)</string>
+    <string name="backup_server_key_passphrase">Key passphrase (if it has one)</string>
+    <string name="backup_server_key_bad">That file isn\'t a private key. Pick the one without .pub.</string>
+    <string name="backup_folders">Folders</string>
+    <string name="backup_auto">Back Up Automatically</string>
+    <string name="backup_auto_off">Off</string>
+    <string name="backup_auto_daily">Daily</string>
+    <string name="backup_auto_weekly">Weekly</string>
+    <string name="backup_auto_charging">Only While Charging</string>
+    <string name="backup_auto_wifi">Only on Wi-Fi</string>
+    <string name="backup_keep">Keep</string>
+    <string name="backup_keep_all">All Backups</string>
+    <plurals name="backup_keep_last">
+        <item quantity="one">Last %d Backup</item>
+        <item quantity="other">Last %d Backups</item>
+    </plurals>
+    <string name="backup_step_cleaning">Clearing out old backups…</string>
+    <string name="backup_newer_format">This backup was made by a newer version of Capiqlo. Update Capiqlo to restore it.</string>
+    <string name="backup_folders_all_toggle">All Folders</string>
+    <string name="backup_folders_loading">Reading your folders…</string>
+    <string name="backup_folders_footer">Photos and videos in folders that are on are backed up. New folders are on. Folders left out in Settings → Library aren\'t listed.</string>
+    <plurals name="backup_folder_items">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <string name="backup_server_key">Server key: %1$s. If you can, check it matches the server\'s before trusting it.</string>
+    <string name="backup_server_trust">Trust and Connect</string>
+    <string name="backup_server_key_changed">The server\'s identity key changed since Capiqlo first connected. If you didn\'t reinstall or replace the server, someone else may be answering at its address. To trust the new key, stop backing up here and connect again.</string>
+    <string name="backup_setting_up">Setting up…</string>
+    <string name="backup_server_checking">Connecting…</string>
+    <string name="backup_server_failed">Couldn\'t connect: %1$s</string>
+    <string name="backup_step_uploading">Backing up…</string>
+    <string name="backup_step_downloading">Getting the backup…</string>
+    <string name="backup_step_matching">Matching your photos…</string>
+    <string name="backup_restore">Restore…</string>
+    <string name="backup_restore_none">No backups in this folder yet.</string>
+    <string name="backup_restore_title">Restore This Backup?</string>
+    <string name="backup_restore_message">%1$s on this phone are replaced with the backup\'s. Capiqlo restarts to finish.</string>
+    <string name="backup_restore_message_files">Photos, videos and hidden files missing from this phone come back. Files already here aren\'t changed.</string>
+    <string name="backup_restore_go">Restore</string>
+    <string name="backup_change_password">Change Password</string>
+    <string name="backup_change_password_message">The new password opens this backup from now on. The recovery key stays the same.</string>
+    <string name="backup_password_changed">Password changed</string>
+    <string name="backup_new_recovery_key">New Recovery Key</string>
+    <string name="backup_new_recovery_key_message">The old recovery key stops working, and you get a new one to keep.</string>
+    <string name="backup_new_recovery_key_make">Make New Key</string>
+    <string name="backup_encrypt_title">Encrypt Backups?</string>
+    <string name="backup_encrypt_message">Choose a password, at least 8 characters. Only it or the recovery key can open your backups. Without one, anyone who can open the backup folder can see what\'s in it.</string>
+    <string name="backup_no_encryption">Don\'t Encrypt</string>
+    <string name="backup_unlock_title">Open Backup</string>
+    <string name="backup_unlock_message">This folder has an encrypted Capiqlo backup. Enter its password.</string>
+    <string name="backup_unlock_wrong">That password or recovery key doesn\'t open this backup</string>
+    <string name="backup_use_recovery">Use Recovery Key</string>
+    <string name="backup_use_password">Use Password</string>
+    <string name="backup_recovery_enter">Enter the recovery key you kept when you set up this backup.</string>
+    <string name="backup_password">Password</string>
+    <string name="backup_password_again">Password again</string>
+    <string name="backup_password_short">At least 8 characters</string>
+    <string name="backup_recovery_key">Recovery key</string>
+    <string name="backup_recovery_title">Your Recovery Key</string>
+    <string name="backup_recovery_message">If you forget the password, this key opens your backups. Keep it somewhere safe, not in the backup folder: Capiqlo doesn\'t keep it, and without the password or this key nobody can open them.</string>
+    <string name="backup_recovery_copied">Copied</string>
+    <string name="backup_recovery_save_file">Save as File…</string>
+    <string name="backup_recovery_file_saved">Saved</string>
+    <string name="backup_recovery_file_failed">Couldn\'t save the file</string>
+    <string name="backup_recovery_file_in_backup">That\'s your backup folder: anyone with it could open your backups. Save the key somewhere else.</string>
+    <string name="backup_recovery_file_name">Capiqlo recovery key.txt</string>
+    <string name="backup_recovery_file">Capiqlo Backup recovery key\n\n%1$s\n\nThis key opens your Capiqlo backups if you forget the password. Keep it somewhere safe and private: anyone with it and your backup folder can open them.</string>
+    <string name="backup_recovery_saved">I\'ve Kept It</string>
+    <string name="settings_category_storage">Storage</string>
+    <string name="settings_category_permissions">Permissions</string>
+    <string name="settings_category_backup">Backup &amp; Import</string>
+    <string name="settings_category_about">About</string>
+    <string name="settings_category_developer">Developer Options</string>
+    <!-- Under each category's name on the Settings page, in the Material style: what's inside. -->
+    <string name="settings_summary_appearance">Theme, style and colours</string>
+    <string name="settings_summary_library">Date headers, the grid\'s edge and excluded folders</string>
+    <string name="settings_summary_photos_videos">The viewer, videos, maps and slideshows</string>
+    <string name="settings_summary_privacy">Hidden, App Lock and encryption</string>
+    <string name="settings_summary_smart_features">Search, faces, text, subtitles and cutout</string>
+    <string name="settings_summary_storage">What Capiqlo keeps on this phone</string>
+    <string name="settings_kw_storage">storage space size cache free up delete models index thumbnails</string>
+    <!-- Settings → Storage -->
+    <string name="storage_used">%1$s used</string>
+    <string name="storage_free">%1$s free</string>
+    <string name="storage_phone_free">%1$s free of %2$s on this phone</string>
+    <string name="storage_recommendations">Recommendations</string>
+    <string name="storage_app">App</string>
+    <string name="storage_models">Smart Features Models</string>
+    <string name="storage_indexes">Indexes</string>
+    <string name="storage_caches">Caches</string>
+    <string name="storage_other">Other</string>
+    <string name="storage_trash">Recently Deleted</string>
+    <string name="storage_trash_footer">Photos and videos you deleted. Android removes them for good after 30 days.</string>
+    <string name="storage_your_files">Your Files</string>
+    <string name="storage_your_files_footer">Your own photos and videos, not counted in Capiqlo\'s total. Deleted ones go for good after 30 days.</string>
+    <string name="storage_vault">Encrypted Hidden</string>
+    <plurals name="storage_vault_items">
+        <item quantity="one">%d encrypted item</item>
+        <item quantity="other">%d encrypted items</item>
+    </plurals>
+    <string name="storage_part_search">Search</string>
+    <string name="storage_part_faces">Faces</string>
+    <string name="storage_part_text">Text</string>
+    <string name="storage_part_subtitles">Subtitles</string>
+    <string name="storage_part_cutout">Cutout</string>
+    <string name="storage_part_smart_auto">Smart Auto</string>
+    <string name="storage_part_npu">NPU runtime</string>
+    <string name="storage_part_old_search">Old search index</string>
+    <string name="storage_part_thumbnails">Thumbnails</string>
+    <string name="storage_part_gpu">GPU programs</string>
+    <string name="storage_part_frames">Video frames</string>
+    <string name="storage_part_other_cache">Other</string>
+    <string name="storage_old_search">Remove Old Search Index</string>
+    <string name="storage_old_search_about">Kept from the search model you used before, so switching back to it is quick. Nothing uses it now (%1$s).</string>
+    <string name="storage_clear_thumbnails">Clear Thumbnails</string>
+    <string name="storage_clear_thumbnails_detail">Grid thumbnails are made again as you scroll (%1$s).</string>
+    <string name="storage_clear">Clear</string>
+    <string name="storage_part_edit_originals">Originals of Edited Photos</string>
+    <string name="storage_edit_originals">Remove Originals of Edits</string>
+    <string name="storage_edit_originals_about">Kept so photos saved over with an edit can be reverted. Without them, Revert isn\'t possible (%1$s).</string>
+    <string name="settings_summary_permissions">What Capiqlo may use on this phone</string>
+    <string name="settings_summary_backup">Save or bring back settings and favourites</string>
+    <string name="settings_summary_about">App name, version and details</string>
+    <string name="settings_summary_developer">Tools for testing Capiqlo</string>
+
+    <!-- Settings: main page -->
+    <string name="settings_search_hint">Search settings</string>
+    <string name="settings_clear">Clear</string>
+    <string name="settings_no_match">No settings match “%1$s”.</string>
+    <string name="settings_results">Results</string>
+    <string name="settings_update_available">Capiqlo %1$s Is Available</string>
+    <string name="main_update_message">A new version of Capiqlo is ready to download.</string>
+    <string name="main_update_view">View Update</string>
+    <string name="main_update_later">Later</string>
+    
+    
+    
+    
+    
+    
+    
+    <string name="settings_app_lock_on">App Lock On</string>
+    <!-- Permissions granted, e.g. "2 of 3" -->
+    <string name="settings_permissions_count">%1$d of %2$d</string>
+
+    <!-- Settings search: entry titles that only appear in search results -->
+    <string name="settings_entry_slide_time">Slideshow: Each Photo For</string>
+    <string name="settings_entry_slide_transition">Slideshow: Transition</string>
+    <string name="settings_entry_slide_shuffle">Slideshow: Shuffle</string>
+    <string name="settings_entry_slide_repeat">Slideshow: Repeat</string>
+    <string name="settings_entry_search_quality">Search Quality</string>
+    <string name="settings_entry_search_model">Search Model</string>
+    <string name="settings_entry_indexed">Indexed</string>
+    <string name="settings_entry_subtitle_quality">Subtitle Quality</string>
+    <string name="settings_entry_subtitles_model">Subtitles Model</string>
+    <string name="settings_entry_cutout_model">Cutout Model</string>
+    <string name="settings_entry_scheduled_indexing">Scheduled Indexing</string>
+    <string name="settings_entry_index_on_battery">Index on Battery</string>
+    <string name="settings_entry_unrestricted_battery">Unrestricted Battery</string>
+    <string name="settings_entry_video_detail">Video Detail</string>
+    <string name="settings_entry_face_models">Face Models</string>
+    <string name="settings_entry_faces">Faces</string>
+    <string name="settings_entry_text_reader">Text Reader</string>
+    <string name="settings_entry_text_read">Text Read</string>
+    <string name="settings_entry_wifi_only">Download on Wi-Fi Only</string>
+    <string name="settings_entry_hf_token">Hugging Face Token</string>
+    <string name="settings_entry_export">Export Settings</string>
+    <string name="settings_entry_import">Import Settings</string>
+    <string name="settings_entry_import_favorites">Import Favorites</string>
+    
+
+    <!-- Settings search: extra words people might search for each setting by, separated by spaces.
+         Lowercase; any word typed must appear in the setting's name, page or these words. -->
+    <string name="settings_kw_app_icon">launcher home screen logo colour color customize</string>
+    <string name="settings_kw_layout">tablet phone landscape wide side bar rotate</string>
+    <string name="settings_kw_theme">dark mode light mode night appearance</string>
+    <string name="settings_kw_reduce_motion">animations accessibility springs</string>
+    <string name="settings_kw_style">design material you expressive android ios look language</string>
+    <string name="settings_kw_accent">material you monet wallpaper accent color colour custom theme</string>
+    <string name="settings_kw_palette">palette vibrant expressive tonal monochrome rainbow colours</string>
+    <string name="settings_kw_pure_black">amoled oled black dark battery</string>
+    <string name="settings_kw_liquid_glass">glass refraction lens effect gpu</string>
+    <string name="settings_kw_reduce_blur">blur transparency solid frosted readability battery</string>
+    <string name="settings_kw_date_headers">sections days months years grouping</string>
+    <string name="settings_kw_excluded">ignore folders hide whatsapp junk</string>
+    <string name="settings_kw_curved_edge">fast scroll scrollbar handle edge</string>
+    <string name="settings_kw_ultra_hdr">hdr brightness glow</string>
+    <string name="settings_kw_film_strip">thumbnails strip scrubber skim viewer height size</string>
+    <string name="settings_kw_swipe_up_details">swipe up gesture details info sheet viewer disable samsung</string>
+    <string name="settings_kw_maps">map location openstreetmap openfreemap network privacy</string>
+    <string name="settings_kw_autoplay">video play automatically</string>
+    <string name="settings_kw_loop">repeat video</string>
+    <string name="settings_kw_slide_time">slideshow seconds duration timing</string>
+    <string name="settings_kw_slide_transition">slideshow fade slide</string>
+    <string name="settings_kw_slide_shuffle">slideshow random order</string>
+    <string name="settings_kw_slide_repeat">slideshow loop</string>
+    <string name="settings_kw_capiqlo_lock">pin pattern password change set up passcode</string>
+    <string name="settings_kw_biometrics">biometric unlock fingerprint face</string>
+    <string name="settings_kw_app_lock">lock app open protect</string>
+    <string name="settings_kw_lock_after">timeout minutes app lock</string>
+    <string name="settings_kw_hidden">hide private secret vault</string>
+    <string name="settings_kw_encrypt">encryption vault secure</string>
+    <string name="settings_kw_search_quality">accurate fast ai model smart search</string>
+    <string name="settings_kw_search_model">download remove update ai smart search</string>
+    <string name="settings_kw_indexed">indexing progress smart search</string>
+    <string name="settings_kw_subtitle_quality">subtitles captions cc transcription speech model</string>
+    <string name="settings_kw_subtitles_model">subtitles captions cc transcription speech download</string>
+    <string name="settings_kw_cutout_model">cutout cut out lift subject sticker background remove copy download</string>
+    <string name="settings_kw_scheduled_indexing">overnight night time schedule hours indexing background sleep</string>
+    <string name="settings_kw_index_on_battery">charging battery background scan indexing</string>
+    <string name="settings_kw_unrestricted_battery">battery optimization optimisation background indexing doze unrestricted</string>
+    <string name="settings_kw_video_detail">video frames resolution faces quality speed</string>
+    <string name="settings_kw_face_model">people faces persons download remove update</string>
+    <string name="settings_kw_faces">people faces persons grouping progress</string>
+    <string name="settings_kw_text_model">ocr words text in photos screenshots download remove update</string>
+    <string name="settings_kw_text_read">ocr words text in photos screenshots reading progress</string>
+    <string name="settings_kw_wifi_only">mobile data cellular download</string>
+    <string name="settings_kw_pretend_slow">hardware check slow phone warning test developer</string>
+    <string name="settings_kw_search_details">debug search sections scores developer</string>
+    <string name="settings_kw_hf_token">huggingface token download speed</string>
+    <string name="settings_kw_media_management">delete favorite trash permission confirm</string>
+    <string name="settings_kw_all_files">storage hidden folders permission rename</string>
+    <string name="settings_kw_location">gps map places permission</string>
+    <string name="settings_kw_export">backup save</string>
+    <string name="settings_kw_import">restore backup</string>
+    <string name="settings_kw_import_favorites">fossify aves favourites hearts</string>
+    
+    
+    
+    
+    
+    
+    
+    <string name="settings_kw_version">about app version</string>
+
+    <!-- Settings: Appearance -->
+    <string name="settings_group_display">Display</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_layout">Layout</string>
+    <string name="settings_layout_auto">Automatic</string>
+    <string name="settings_layout_phone">Phone</string>
+    <string name="settings_layout_tablet">Tablet</string>
+    <string name="settings_reduce_motion">Reduce Motion</string>
+    <string name="settings_reduce_motion_subtitle">No flying photos, springs or bounces</string>
+    <string name="settings_group_style">Style</string>
+    <string name="settings_style">Style</string>
+    <string name="settings_style_footer">Capiqlo is the app\'s own look. Material 3 Expressive is Android\'s: its own pages, icons and motion, your colours, and the newest photos first. Liquid Glass belongs to Capiqlo\'s look.</string>
+    <string name="settings_group_colour">Colour</string>
+    <string name="settings_colour_footer">Colour is what Material builds its whole scheme from: your wallpaper\'s, one of these, or one you mix. Palette sets how far the other colours stray from it. Pure Black makes the dark theme\'s backgrounds black, which saves power on OLED screens.</string>
+    <string name="settings_accent">Colour</string>
+    <string name="settings_accent_wallpaper">Wallpaper</string>
+    <string name="settings_accent_default">Capiqlo blue</string>
+    <string name="settings_accent_custom">Custom</string>
+    <string name="settings_accent_hue">Hue</string>
+    <string name="settings_palette">Palette</string>
+    <string name="settings_pure_black">Pure Black</string>
+    <string name="settings_pure_black_subtitle">Black backgrounds in the dark theme</string>
+    <string name="settings_app_icon">App Icon</string>
+    <string name="settings_app_icon_footer">The icon changes when you leave Capiqlo, and the Home screen can take a few seconds to show it. Some launchers drop Capiqlo\'s Home screen shortcut when its icon changes; add it again from the app list.</string>
+    <!-- Names of the app icons. First Light and Bloom are the two designs; the rest are their colours. -->
+    <string name="app_icon_first_light">First Light</string>
+    <string name="app_icon_dusk">Dusk</string>
+    <string name="app_icon_ocean">Ocean</string>
+    <string name="app_icon_forest">Forest</string>
+    <string name="app_icon_rose">Rose</string>
+    <string name="app_icon_graphite">Graphite</string>
+    <string name="app_icon_bloom">Bloom</string>
+    <string name="app_icon_bloom_dark">Bloom Dark</string>
+    <string name="app_icon_bloom_ocean">Bloom Ocean</string>
+    <string name="app_icon_bloom_sunset">Bloom Sunset</string>
+    <string name="settings_group_glass">Glass</string>
+    <string name="settings_glass_footer">Liquid Glass: buttons, bars, menus and switches made of glass that bends what\'s behind it. Off, they\'re solid. Reduce Blur keeps the glass with much less blur: clearer, and lighter on the GPU.</string>
+    <string name="settings_liquid_glass">Liquid Glass</string>
+    <string name="settings_reduce_blur">Reduce Blur</string>
+    <string name="settings_reduce_blur_needs_glass">Only with Liquid Glass</string>
+
+    <!-- Settings: Library -->
+    <string name="settings_group_grid">Grid</string>
+    <string name="settings_grid_footer">Headers show when photos are sorted by date.</string>
+    <string name="settings_date_headers">Date Headers</string>
+    <string name="settings_curved_edge">Curved Edge Display</string>
+    <string name="settings_curved_edge_subtitle">Keep the fast-scroll handle off the curve, where touches are ignored</string>
+    <string name="settings_group_folders">Folders</string>
+    <string name="settings_excluded_folders">Excluded Folders</string>
+    <string name="settings_excluded_folders_subtitle">Folders Capiqlo ignores</string>
+    <string name="settings_none">None</string>
+
+    <!-- Settings: Photos & Videos -->
+    <string name="settings_group_photos">Photos</string>
+    <string name="settings_hdr_footer">Ultra HDR photos can glow brighter than white. Match Brightness keeps to your brightness; Full HDR turns the screen all the way up while an HDR photo or video is shown, like Chrome.</string>
+    <string name="settings_ultra_hdr">Ultra HDR</string>
+    <string name="settings_group_viewer">Viewer</string>
+    <string name="settings_film_strip_footer">Film Strip: the thumbnails above the viewer\'s buttons; drag them to skim through photos. Swipe Up for Details: off if it gets in the way of your phone\'s gestures; the info button still opens the details.</string>
+    <string name="settings_film_strip">Film Strip</string>
+    <string name="settings_swipe_up_details">Swipe Up for Details</string>
+    <string name="settings_group_location">Location</string>
+    <string name="settings_maps_footer">Shows where photos were taken on a map in their details. Map tiles download from OpenFreeMap (OpenStreetMap data): it sees which area is shown, nothing else. Off: the place name and coordinates only, and Capiqlo doesn\'t contact it.</string>
+    <string name="settings_map_style">Map Style</string>
+    <string name="settings_map_style_match">Match App</string>
+    <string name="settings_map_style_light">Light</string>
+    <string name="settings_map_style_dark">Dark</string>
+    <string name="settings_maps">Maps</string>
+    <string name="settings_group_videos">Videos</string>
+    <string name="settings_autoplay_videos">Autoplay Videos</string>
+    <string name="settings_loop_videos">Loop Videos</string>
+    <string name="settings_start_over">Start over at the end</string>
+    <string name="settings_group_slideshow">Slideshow</string>
+    <string name="settings_each_photo_for">Each Photo For</string>
+    <plurals name="settings_slide_seconds">
+        <item quantity="one">%d second</item>
+        <item quantity="other">%d seconds</item>
+    </plurals>
+    <string name="settings_transition">Transition</string>
+    <string name="settings_transition_slide">Slide</string>
+    <string name="settings_transition_fade">Fade</string>
+    <string name="settings_shuffle">Shuffle</string>
+    <string name="settings_repeat">Repeat</string>
+
+    <!-- Settings: Privacy & Security -->
+    <string name="settings_capiqlo_lock">Capiqlo Lock</string>
+    <string name="settings_capiqlo_lock_footer">Capiqlo\'s lock (PIN, pattern or password) guards Hidden, and with App Lock all of Capiqlo. It\'s separate from your phone\'s screen lock.</string>
+    <string name="settings_change_capiqlo_lock">Change Capiqlo Lock</string>
+    <string name="settings_set_up_capiqlo_lock">Set Up Capiqlo Lock</string>
+    <string name="settings_biometrics">Fingerprint or Face</string>
+    <string name="settings_biometrics_subtitle">Unlock faster</string>
+    <string name="settings_app_lock">App Lock</string>
+    <string name="settings_app_lock_subtitle">Ask for Capiqlo\'s lock when opening Capiqlo</string>
+    <string name="settings_lock_after">Lock After</string>
+    <string name="settings_lock_immediately">Immediately</string>
+    <plurals name="settings_lock_minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <string name="settings_hidden">Hidden</string>
+    <string name="settings_hidden_subtitle">Out of your library and most apps, locked in Capiqlo</string>
+    <string name="settings_encrypt_hidden">Encrypt Hidden</string>
+    <string name="settings_encrypt_hidden_subtitle">So no other app or file manager can see them</string>
+    <string name="settings_encrypt_weak_lock">Your encrypted items are protected by your PIN or pattern. If someone copies Capiqlo’s vault folder off this phone, a PIN or pattern can be guessed with enough computing power. For stronger protection, use Change Capiqlo Lock above and choose a password.</string>
+    <string name="settings_hidden_screenshots">Allow Screenshots</string>
+    <string name="settings_hidden_screenshots_subtitle">Off: Hidden can’t be screenshotted or recorded, and is blank in recent apps</string>
+    <string name="settings_kw_hidden_screenshots">screenshot screen recording recents secure hidden privacy</string>
+
+    <!-- Settings: Permissions -->
+    <string name="settings_group_android_permissions">Android Permissions</string>
+    <string name="settings_permissions_footer">Capiqlo works without these; they unlock the features named. Each opens Android\'s settings.</string>
+    <string name="settings_media_management">Media Management</string>
+    <string name="settings_media_management_subtitle">Delete and favorite without asking each time</string>
+    <string name="settings_all_files">All Files Access</string>
+    <string name="settings_all_files_subtitle">Hidden folders, renaming albums, dates on videos</string>
+    <string name="settings_location_in_photos">Location in Photos</string>
+    <string name="settings_location_in_photos_subtitle">Show where photos were taken</string>
+
+    <!-- Settings: Backup & Import -->
+    <string name="settings_group_capiqlo_backup">Settings File</string>
+    <string name="settings_backup_footer">The Hidden lock is never included, so a backup can\'t unlock Hidden.</string>
+    <string name="settings_export_row">Export Settings…</string>
+    <string name="settings_export_subtitle">Settings, album arrangement and favorites</string>
+    <string name="settings_import_row">Import Settings…</string>
+    <string name="settings_import_subtitle">From a Capiqlo backup file</string>
+    <string name="settings_group_other_apps">From Other Apps</string>
+    <string name="settings_import_favorites_row">Import Favorites…</string>
+    <string name="settings_import_favorites_subtitle">From Fossify Gallery (.txt) or Aves (.json)</string>
+
+    <!-- Settings: About -->
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <string name="settings_version">Version</string>
+    
+    
+    <string name="settings_version_value">Sajid Version</string>
+    <string name="settings_about_description">A personal project of Sayed Tahmid Sajid\nFor my loved ones, Sara and Sameeha 💝</string>
+    <!-- %1$s is the developer's name, shown as a link -->
+    
+    <string name="settings_developer_already_on">Developer Options are already on</string>
+    <string name="settings_developer_now_on">Developer Options are on, in Settings</string>
+
+    <!-- Settings: Software Update -->
+    <string name="settings_software_update">Software Update</string>
+    <string name="settings_software_update_footer">Updates are checked online. Nothing about you or your photos is sent.</string>
+    <string name="settings_update_capiqlo_version">Capiqlo %1$s</string>
+    <string name="settings_update_check_now">Check Now</string>
+    <string name="settings_update_checking">Checking…</string>
+    <string name="settings_update_downloading">Downloading %1$d%%</string>
+    <string name="settings_update_installing">Installing…</string>
+    <string name="settings_update_up_to_date">Up to Date</string>
+    <string name="settings_update_no_releases">No Releases Yet</string>
+    <string name="settings_update_check_failed">Couldn\'t Check</string>
+    <string name="settings_update_confirm_title">Install Capiqlo %1$s?</string>
+    <!-- %1$.0f is the download size in megabytes -->
+    <string name="settings_update_confirm_message_size">Downloads the update (%1$.0f MB), then Android asks to install it.</string>
+    <string name="settings_update_confirm_message">Downloads the update, then Android asks to install it.</string>
+    <string name="settings_update_check_automatically">Check Automatically</string>
+    <string name="settings_update_check_automatically_subtitle">Once a day, when Capiqlo opens</string>
+    <string name="settings_update_channel">Update Channel</string>
+    <string name="settings_update_channel_stable">Stable</string>
+    <string name="settings_update_channel_beta">Beta</string>
+    <string name="settings_update_channel_subtitle">Beta gets new features first. They may have bugs.</string>
+    <string name="settings_update_allow_install">Allow Capiqlo to install apps, then tap Install again</string>
+    <string name="settings_update_not_signed">This update isn\'t signed like your Capiqlo, so it wasn\'t installed</string>
+    <string name="settings_update_download_failed">The update couldn\'t be downloaded</string>
+
+    <!-- Settings: Developer Options -->
+    <string name="settings_developer_search_footer">Splits results by how they matched (names, folders and dates; people; text in photos; Smart Search), each one row until See All, with Smart Search\'s rank and score on each photo.</string>
+    <string name="settings_search_details">Search Details</string>
+    <string name="settings_pretend_slow">Pretend This Phone Is Slow</string>
+    <string name="settings_pretend_slow_subtitle">Shows what a phone below Capiqlo\'s bar sees in onboarding and Smart Features</string>
+    <string name="settings_group_onboarding">Onboarding</string>
+    <string name="settings_onboarding_footer">Shows first launch again, from the start. Nothing is reset.</string>
+    <string name="settings_show_onboarding">Show Onboarding</string>
+    <string name="settings_developer_footer">Hides this page from Settings until Version in About is tapped seven times again.</string>
+    <string name="settings_show_developer_options">Show Developer Options</string>
+
+    <!-- Settings: Excluded Folders -->
+    <string name="settings_excluded_intro">Capiqlo ignores these folders and everything inside them, except folders you show anyway. The files stay where they are, and other apps still see them.</string>
+    <string name="settings_group_shown">Shown Anyway</string>
+    <string name="settings_all_folders">All Folders</string>
+    <string name="settings_show_anyway">Show</string>
+    <string name="settings_hide">Hide</string>
+    <string name="settings_folder_excluded">%1$s · Excluded</string>
+    <string name="settings_folder_shown">%1$s · Shown anyway</string>
+    <string name="settings_folder_excluded_with">%1$s · Excluded with %2$s</string>
+    <string name="settings_folder_up">Back to %1$s</string>
+    <string name="settings_group_excluded">Excluded</string>
+    <plurals name="settings_excluded_items">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <string name="settings_include">Include</string>
+    <string name="settings_group_suggested">Suggested</string>
+    <string name="settings_suggested_footer">Folders that look like software projects: their images are usually icons and build files.</string>
+    <plurals name="settings_code_images">
+        <item quantity="one">%d code images</item>
+        <item quantity="other">%d code images</item>
+    </plurals>
+    <string name="settings_exclude">Exclude</string>
+    <!-- A folder's path, then what's in it -->
+    <string name="settings_folder_subtitle">%1$s · %2$s</string>
+
+    <!-- Resize or Convert dialog -->
+    <string name="settings_resize_title">Resize or Convert</string>
+    <string name="settings_resize_message_one">Saves a new copy next to the original.</string>
+    <plurals name="settings_resize_message">
+        <item quantity="one">Saves new copies of %d photos next to the originals.</item>
+        <item quantity="other">Saves new copies of %d photos next to the originals.</item>
+    </plurals>
+    <string name="settings_resize_size">Size</string>
+    <string name="settings_resize_format">Format</string>
+    <string name="settings_resize_quality">Quality</string>
+    <string name="settings_resize_save_copy">Save Copy</string>
+    <string name="settings_resize_save_copies">Save Copies</string>
+
+    <!-- ===== Smart Features settings and open-source licenses ===== -->
+    <!-- Model packs and tiers (labels from the AI library) -->
+    <string name="smart_pack_search">Smart Search</string>
+    <string name="smart_pack_text">Text Reading</string>
+    <string name="smart_pack_faces">Faces</string>
+    <string name="smart_pack_subtitles">Subtitles</string>
+    <string name="smart_pack_cutout">Cutout</string>
+    <string name="smart_tier_accurate">Accurate</string>
+    <string name="smart_tier_fast">Fast</string>
+    <string name="smart_video_high">High</string>
+    <string name="smart_video_medium">Medium</string>
+    <string name="smart_video_low">Low</string>
+    <string name="smart_option_size">%1$s · %2$s</string>
+    <string name="smart_option_px">%1$s · %2$d px</string>
+
+    <!-- Indexing progress -->
+    <string name="smart_all_count">All %1$,d</string>
+    <string name="smart_count_of">%1$,d of %2$,d</string>
+
+    <!-- Pack status -->
+    <string name="smart_remove_frees">Frees %1$s</string>
+    <string name="smart_remove_message_size">%1$s (%2$s)</string>
+    <string name="smart_status_downloading">Downloading · %1$s of %2$s</string>
+    <string name="smart_status_queued">Queued, after %1$s</string>
+    <string name="smart_status_waiting_wifi">Waiting for Wi-Fi…</string>
+    <string name="smart_status_waiting_connection">Waiting for a connection…</string>
+    <string name="smart_status_failed">Couldn\'t download: %1$s</string>
+    <string name="smart_status_switching">Using %1$s · %2$s is %3$s</string>
+    <string name="smart_status_update">Update available · %1$s</string>
+
+    <!-- Smart Search -->
+    <string name="smart_search_title">Smart Search</string>
+    <string name="smart_search_footer">Find photos by what\'s in them, like “cat asleep on a sofa”. Accurate finds more and understands many languages; Fast is smaller and quicker to set up, in English.</string>
+    <string name="smart_search_quality">Search Quality</string>
+    <string name="smart_search_model">Search Model</string>
+    <string name="smart_search_remove_title">Remove Smart Search?</string>
+    <string name="smart_search_delete_data">Also Delete Index</string>
+
+    <!-- Text in Photos -->
+    <string name="smart_text_title">Text in Photos</string>
+    <string name="smart_text_footer">Search the words in photos, screenshots and videos, like a name in a chat. Reads Latin scripts, Chinese and Japanese.</string>
+    <string name="smart_text_model">Text Reader</string>
+    <string name="smart_text_remove_title">Remove Text Reading?</string>
+    <string name="smart_text_delete_data">Also Delete Text Found</string>
+
+    <!-- Faces -->
+    <string name="smart_faces_title">Faces</string>
+    <string name="smart_faces_footer">Groups photos and videos by person, in Collections → People. Name people to find them in Search.</string>
+    <string name="smart_faces_model">Face Models</string>
+    <string name="smart_faces_remove_title">Remove Faces?</string>
+    <string name="smart_faces_delete_data">Also Delete People</string>
+
+    <!-- Subtitles -->
+    <string name="smart_subtitles_title">Subtitles</string>
+    <string name="smart_subtitles_footer">Tap CC on a video to make subtitles on this phone. Works for English, German, French, Spanish, Italian, Dutch and Polish speech; music without speech gets none.</string>
+    <string name="smart_subtitles_quality">Subtitle Quality</string>
+    <string name="smart_subtitles_model">Subtitles Model</string>
+    <string name="smart_subtitles_remove_title">Remove Subtitles?</string>
+    <string name="smart_subtitles_remove_message">CC can\'t make new subtitles until you download it again. Subtitles already made stay</string>
+    <string name="smart_cutout_title">Cutout</string>
+    <string name="smart_cutout_footer">Touch and hold a person, pet or thing in a photo to lift it off the background, then copy, share or save it. Works on this phone, without the internet.</string>
+    <string name="smart_cutout_model">Cutout Model</string>
+    <string name="smart_cutout_remove_title">Remove Cutout?</string>
+    <string name="smart_cutout_remove_message">Touch and hold won\'t lift subjects out of photos until you download it again</string>
+    <string name="cutout_copy">Copy</string>
+    <string name="cutout_share">Share</string>
+    <string name="cutout_save">Save</string>
+    <string name="cutout_copied">Cutout copied</string>
+    <string name="cutout_saved">Saved to Pictures/Cutouts</string>
+    <string name="cutout_save_failed">Couldn\'t save the cutout</string>
+    <string name="cutout_nothing">No subject found here</string>
+    <string name="cutout_download">To lift subjects out of photos, download Cutout in Settings → Smart Features</string>
+
+    <!-- Scheduled Indexing -->
+    <string name="smart_schedule_title">Scheduled Indexing</string>
+    <string name="smart_schedule_footer_on">Photos and videos are indexed only in these hours, plugged in or not (it stops if the battery runs low or the phone gets warm). New photos are still added as they arrive. Unplugged, Android lets background work run only now and then at night, so it\'s fastest on the charger.</string>
+    <string name="smart_schedule_footer_off">Index the backlog at a time you choose, like overnight, instead of whenever the phone charges.</string>
+    <string name="smart_schedule_starts">Starts</string>
+    <string name="smart_schedule_ends">Ends</string>
+
+    <!-- Indexing and Downloads -->
+    <string name="smart_downloads_title">Indexing and Downloads</string>
+    <string name="smart_downloads_footer">Models download once from Hugging Face, or from hf-mirror.com where Hugging Face is blocked (as in China). Every file is checked against its fingerprint, so a mirror can\'t change them. Your photos and searches never leave this phone.</string>
+    <string name="smart_download_from">Download From</string>
+    <string name="smart_download_from_hf">Hugging Face</string>
+    <string name="smart_download_from_mirror">hf-mirror.com (China)</string>
+    <string name="smart_index_on_battery">Index on Battery</string>
+    <string name="smart_pause_title">Pause Indexing</string>
+    <string name="smart_pause_until">Until %1$s</string>
+    <string name="smart_pause_until_resumed">Until you turn it back on</string>
+    <string name="smart_pause_hour">For an hour</string>
+    <string name="smart_pause_eight_hours">For 8 hours</string>
+    <string name="smart_pause_forever">Until I turn it back on</string>
+    <string name="smart_index_search">Index for Search</string>
+    <string name="smart_index_text">Read Text in Photos</string>
+    <string name="smart_index_video_text">Read Text in Videos</string>
+    <string name="smart_index_faces">Find Faces</string>
+    <string name="smart_unrestricted_battery">Unrestricted Battery</string>
+    <string name="smart_video_text_title">Text in Videos</string>
+    <string name="smart_video_text_short">Short Videos</string>
+    <string name="smart_video_text_short_subtitle">Up to 1 minute</string>
+    <string name="smart_video_text_medium">Medium Videos</string>
+    <string name="smart_video_text_medium_subtitle">1 to 2 minutes</string>
+    <string name="smart_video_text_long">Long Videos</string>
+    <string name="smart_video_text_long_subtitle">Over 2 minutes</string>
+    <string name="smart_video_text_max_frames">Max Frames</string>
+    <string name="smart_video_text_max_frames_subtitle">In long videos. 0: no limit; above it, that many spread through the video</string>
+    <!-- After the Max Frames number, e.g. "120 frames" -->
+    <string name="smart_video_text_frames_unit">frames</string>
+    <!-- After the frames-a-second number, e.g. "2 /s" -->
+    <string name="smart_video_text_unit">/s</string>
+    <string name="smart_video_text_footer">How many frames each second are read for text. More frames catch quicker captions. Never more than the video has. Applies to videos read from now on.</string>
+    <string name="smart_video_text_slow">More frames make reading slower: every frame takes a fraction of a second, so 10 a second reads a 1-minute video about 5 times slower than 2 a second.</string>
+    <string name="settings_kw_video_text">text captions subtitles frames per second fps video ocr read</string>
+    <string name="smart_video_detail">Video Detail</string>
+    <string name="smart_wifi_only">Download on Wi-Fi Only</string>
+    <string name="smart_hf_token">Hugging Face Token</string>
+    <string name="smart_hf_token_saved">Saved</string>
+    <string name="smart_hf_token_none">None</string>
+    <string name="smart_hf_token_remove_title">Remove Your Token?</string>
+    <string name="smart_hf_token_remove_message">Downloads will go without it. It\'s stored encrypted on this phone only.</string>
+
+    <!-- Licenses screen -->
+    <string name="licenses_title">Licenses</string>
+    <string name="licenses_intro">A few small components that help this app work.</string>
+    <string name="licenses_credits">Components</string>
+
+    <!-- What each credited project is used for -->
+    <string name="licenses_used_backdrop">The liquid glass you see everywhere in Capiqlo</string>
+    <string name="licenses_used_liquid_glass_easy">The motion of the glass selection pill in the tab bar</string>
+    <string name="licenses_used_telephoto">Zooming and tiled loading of large photos</string>
+    <string name="licenses_used_coil">Image loading</string>
+    <string name="licenses_used_material_symbols">The icons of the Material 3 Expressive style</string>
+    <string name="licenses_used_material_kolor">Material colour schemes from the colour you choose</string>
+    <string name="editor_edit">Edit</string>
+    <string name="editor_crop">Crop</string>
+    <string name="editor_filters">Filters</string>
+    <string name="editor_reset">Reset</string>
+    <string name="editor_rotate">Rotate Left</string>
+    <string name="editor_flip">Flip</string>
+    <string name="editor_degrees">%1$d°</string>
+    <string name="editor_shape_free">Free</string>
+    <string name="editor_shape_original">Original</string>
+    <string name="editor_shape_square">Square</string>
+    <string name="editor_exposure">Exposure</string>
+    <string name="editor_brightness">Brightness</string>
+    <string name="editor_contrast">Contrast</string>
+    <string name="editor_saturation">Saturation</string>
+    <string name="editor_tint">Tint</string>
+    <string name="editor_vignette">Vignette</string>
+    <string name="editor_brilliance">Brilliance</string>
+    <string name="editor_highlights">Highlights</string>
+    <string name="editor_shadows">Shadows</string>
+    <string name="editor_whites">Whites</string>
+    <string name="editor_blacks">Blacks</string>
+    <string name="editor_temperature">Temperature</string>
+    <string name="editor_vibrance">Vibrance</string>
+    <string name="editor_clarity">Clarity</string>
+    <string name="editor_texture">Texture</string>
+    <string name="editor_sharpen">Sharpen</string>
+    <string name="editor_noise_reduction">Noise Reduction</string>
+    <string name="editor_grain">Grain</string>
+    <string name="editor_grain_size">Grain Size</string>
+    <string name="editor_auto">Auto</string>
+    <string name="editor_masks">Masks</string>
+    <string name="editor_mask_subject">Subject</string>
+    <string name="editor_mask_background">Background</string>
+    <string name="editor_mask_sky">Sky</string>
+    <string name="editor_mask_radial">Radial</string>
+    <string name="editor_mask_linear">Linear</string>
+    <string name="editor_mask_invert">Invert</string>
+    <string name="editor_mask_delete">Delete</string>
+    <string name="editor_mask_feather">Feather</string>
+    <string name="editor_mask_pick_hint">Tap subjects on the photo to choose them</string>
+    <string name="editor_mask_all_subjects">All Subjects</string>
+    <string name="editor_mask_needs_cutout">To select subjects, download Cutout in Settings → Smart Features</string>
+    <string name="editor_fit">Fit</string>
+    <string name="editor_fit_none">None</string>
+    <string name="editor_fit_blur">Blur</string>
+    <string name="editor_fit_edge">Edge Colour</string>
+    <string name="editor_fit_white">White</string>
+    <string name="editor_fit_black">Black</string>
+    <string name="editor_fit_margin">Margin</string>
+    <string name="editor_fit_corners">Corners</string>
+    <string name="editor_smart_auto_download">Download Smart Auto (2 MB)</string>
+    <string name="editor_smart_auto_downloading">Downloading Smart Auto…</string>
+    <string name="editor_smart_auto_failed">Couldn\'t download Smart Auto</string>
+    <string name="editor_redact">Redact</string>
+    <string name="editor_text">Text</string>
+    <string name="editor_text_add">Add Text</string>
+    <string name="editor_text_edit">Edit</string>
+    <string name="editor_text_align">Alignment</string>
+    <string name="editor_text_style">Style</string>
+    <string name="editor_font_classic">Classic</string>
+    <string name="editor_font_strong">Strong</string>
+    <string name="editor_font_typewriter">Typewriter</string>
+    <string name="editor_font_neon">Neon</string>
+    <string name="editor_font_handwriting">Handwriting</string>
+    <string name="editor_font_serif">Serif</string>
+    <string name="editor_font_bubbly">Bubbly</string>
+    <string name="editor_font_marker">Marker</string>
+    <string name="editor_redact_all_faces">Faces</string>
+    <string name="editor_redact_all_text">Text</string>
+    <string name="editor_redact_clear">Clear</string>
+    <string name="editor_redact_finding_short">Finding…</string>
+    <string name="editor_redact_numbers_short">Numbers</string>
+    <string name="editor_redact_draw">Drag on the photo to cover any part</string>
+    <string name="editor_mask_add">Add</string>
+    <string name="editor_redact_pixelate">Pixelate</string>
+    <string name="editor_redact_blur">Blur</string>
+    <string name="editor_redact_box">Box</string>
+    <string name="editor_redact_strength">Strength</string>
+    <string name="editor_flip_vertical">Flip Vertical</string>
+    <string name="editor_turn_flip">Turn and Flip</string>
+    <string name="editor_shape">Shape</string>
+    <string name="editor_straighten">Straighten</string>
+    <string name="editor_portrait">Portrait</string>
+    <string name="editor_landscape">Landscape</string>
+    <string name="editor_fit_canvas">Canvas</string>
+    <string name="editor_fit_fill">Fill</string>
+    <string name="editor_mask_add_title">Add a Mask</string>
+    <string name="editor_mask_add_long">Add Mask</string>
+    <string name="editor_redact_find">Find</string>
+    <string name="editor_redact_cover">Cover With</string>
+    <string name="editor_text_font">Font</string>
+    <string name="editor_text_colour">Colour</string>
+    <string name="editor_text_plain">Plain</string>
+    <string name="editor_text_shadow">Shadow</string>
+    <string name="editor_text_box">Box</string>
+    <string name="editor_text_soft">Soft</string>
+    <string name="editor_text_align_left">Align Left</string>
+    <string name="editor_text_align_centre">Centre</string>
+    <string name="editor_text_align_right">Align Right</string>
+    <string name="editor_sky_download">Download Sky (88 MB)</string>
+    <string name="editor_sky_downloading">Downloading Sky…</string>
+    <string name="editor_sky_failed">Couldn\'t download Sky</string>
+    <string name="editor_group_light">Light</string>
+    <string name="editor_group_colour">Colour</string>
+    <string name="editor_group_mixer">Colour Mixer</string>
+    <string name="editor_group_curves">Curves</string>
+    <string name="editor_group_detail">Detail</string>
+    <string name="editor_group_effects">Effects</string>
+    <string name="editor_hue">Hue</string>
+    <string name="editor_luminance">Luminance</string>
+    <string name="editor_curve_rgb">RGB</string>
+    <string name="editor_band_red">Red</string>
+    <string name="editor_band_orange">Orange</string>
+    <string name="editor_band_yellow">Yellow</string>
+    <string name="editor_band_green">Green</string>
+    <string name="editor_band_aqua">Aqua</string>
+    <string name="editor_band_blue">Blue</string>
+    <string name="editor_band_purple">Purple</string>
+    <string name="editor_band_magenta">Magenta</string>
+    <string name="editor_filter_none">Original</string>
+    <string name="editor_filter_vivid">Vivid</string>
+    <string name="editor_filter_vivid_warm">Vivid Warm</string>
+    <string name="editor_filter_vivid_cool">Vivid Cool</string>
+    <string name="editor_filter_dramatic">Dramatic</string>
+    <string name="editor_filter_film">Film</string>
+    <string name="editor_filter_portrait">Portrait</string>
+    <string name="editor_filter_cinema">Cinema</string>
+    <string name="editor_filter_golden">Golden</string>
+    <string name="editor_filter_strength">Strength</string>
+    <string name="editor_save_preset">Save Preset</string>
+    <string name="editor_preset">Preset</string>
+    <string name="editor_delete_preset">Delete Preset</string>
+    <string name="editor_copy_edit">Copy Edit</string>
+    <string name="editor_paste_edit">Paste Edit</string>
+    <string name="editor_paste_edit_ellipsis">Paste Edit…</string>
+    <string name="editor_edit_copied">Edit copied</string>
+    <string name="main_paste">Paste</string>
+    <string name="main_pasting">Pasting…</string>
+    <plurals name="main_paste_edit_message">
+        <item quantity="one">The copied edit goes on this photo.</item>
+        <item quantity="other">The copied edit goes on these %d photos.</item>
+    </plurals>
+    <plurals name="main_pasted">
+        <item quantity="one">Edited %d photo</item>
+        <item quantity="other">Edited %d photos</item>
+    </plurals>
+    <string name="editor_filter_fade">Fade</string>
+    <string name="editor_filter_mono">Mono</string>
+    <string name="editor_filter_noir">Noir</string>
+    <string name="editor_filter_sepia">Sepia</string>
+    <string name="editor_save_copy">Save as Copy</string>
+    <string name="editor_replace_original">Replace Original</string>
+    <string name="editor_saving">Saving…</string>
+    <string name="editor_saved">Saved</string>
+    <string name="editor_saved_copy">Saved as a new photo</string>
+    <string name="editor_save_failed">Couldn\'t save</string>
+    <string name="editor_open_failed">Couldn\'t open this photo for editing</string>
+    <string name="editor_saved_video">Saved as a new video</string>
+    <string name="editor_clip_range">%1$s – %2$s  ·  %3$s</string>
+    <string name="editor_sound_on">Sound On</string>
+    <string name="editor_sound_off">Sound Off</string>
+    <string name="editor_discard">Discard Changes</string>
+    <string name="editor_keep_editing">Keep Editing</string>
+    <string name="editor_undo">Undo</string>
+    <string name="editor_redo">Redo</string>
+    <string name="editor_revert">Revert</string>
+    <string name="editor_revert_to_original">Revert to Original</string>
+    <string name="editor_reverted">Reverted to the original</string>
+    <string name="editor_revert_failed">Couldn\'t revert</string>
+    <string name="editor_compare_original">Original</string>
+    <string name="licenses_used_jxl">JPEG XL photos</string>
+    <string name="licenses_used_avif">AVIF photos, on phones whose own decoder can\'t show them</string>
+    <string name="licenses_used_androidx">UI, video playback, EXIF and the rest of the platform pieces</string>
+    <string name="licenses_used_kotlin">The language and its async library</string>
+    <string name="licenses_used_icons">Icons</string>
+    <string name="licenses_used_geonames">Offline place names for photo locations</string>
+    <string name="licenses_used_siglip">Smart Search, Accurate: the model that understands what\'s in photos</string>
+    <string name="licenses_used_openclip">Smart Search, Fast</string>
+    <string name="licenses_used_immich">A reference used while building the search model.</string>
+    <string name="licenses_used_ocr">Reading text in photos and videos</string>
+    <string name="licenses_used_yunet">Finding faces</string>
+    <string name="licenses_used_sface">Telling faces apart, to group them into people</string>
+    <string name="licenses_used_whistle">Subtitles: speech to text on the phone</string>
+    <string name="licenses_used_silero">Subtitles: finding where people speak</string>
+    <string name="licenses_used_onnx_runtime">Runs most of Capiqlo\'s models on the phone</string>
+    <string name="licenses_used_libraw">Develops camera RAW photos for the editor</string>
+    <string name="licenses_used_sky">Finds the sky for the editor\'s Sky mask</string>
+    <string name="licenses_used_fonts">Fonts for text on photos</string>
+    <string name="licenses_used_litert">Runs models on the phone\'s GPU</string>
+    <string name="licenses_used_ram">The words for \"Looks like\" and search suggestions</string>
+    <string name="licenses_used_maplibre">Draws the maps in photo details</string>
+    <string name="licenses_used_openfreemap">The map tiles and styles</string>
+    <string name="licenses_used_openmaptiles">The map tiles\' schema and style design</string>
+    <string name="licenses_used_osm">The map data</string>
+
+    <!-- ===== Viewer, details sheet, Live Text, map and dialogs ===== -->
+    <!-- Viewer: buttons and accessibility -->
+    <string name="viewer_delete_permanently">Delete permanently</string>
+    <string name="viewer_delete_forever">Delete forever</string>
+    <string name="viewer_more">More</string>
+    <string name="viewer_live_text">Live Text</string>
+    <string name="viewer_play">Play</string>
+    <string name="viewer_pause">Pause</string>
+    <string name="viewer_mute">Mute</string>
+    <string name="viewer_unmute">Unmute</string>
+    <string name="viewer_captions_cc">CC</string>
+    <string name="viewer_seek_back">−10 s</string>
+    <string name="viewer_seek_ahead">+10 s</string>
+    <string name="viewer_today">Today</string>
+    <string name="viewer_yesterday">Yesterday</string>
+    <string name="viewer_caption">Caption</string>
+
+    <!-- Viewer: subtitles on the video -->
+    <string name="viewer_subtitles_unavailable">Subtitles unavailable</string>
+    <string name="viewer_no_speech">No speech</string>
+    <string name="viewer_making_subtitles">Making subtitles…</string>
+
+    <!-- Viewer: ⋯ menu -->
+    <string name="viewer_make_album_cover">Make Album Cover</string>
+    <string name="viewer_move_to_album">Move to Album…</string>
+    <string name="viewer_copy_to_album">Copy to Album…</string>
+    <string name="viewer_rename_ellipsis">Rename…</string>
+    <string name="viewer_adjust_date">Adjust Date &amp; Time…</string>
+    <string name="viewer_resize_convert">Resize or Convert…</string>
+    <string name="viewer_slideshow">Slideshow</string>
+    <string name="viewer_open_with">Open with…</string>
+    <string name="viewer_set_wallpaper">Set as Wallpaper…</string>
+    <string name="viewer_set_as">Set as…</string>
+    <string name="viewer_copy_to_clipboard">Copy to clipboard</string>
+    <string name="viewer_print">Print</string>
+    <string name="viewer_rotate">Rotate</string>
+    <string name="viewer_rotate_left">Rotate Left</string>
+    <string name="viewer_rotate_right">Rotate Right</string>
+    <string name="viewer_rotate_180">Rotate 180°</string>
+
+    <!-- Live Text menu -->
+    <string name="viewer_copy_all">Copy All</string>
+
+    <!-- Details sheet -->
+    <string name="viewer_unnamed">Unnamed</string>
+    <string name="viewer_allow_location">Allow location access to see where photos were taken</string>
+    <string name="viewer_add_caption">Add a Caption</string>
+    <string name="viewer_edit_caption">Edit caption</string>
+    <string name="viewer_looks_like">Looks like</string>
+    <string name="viewer_subtitles">Subtitles</string>
+    <string name="viewer_copy_with_times">Copy with Times</string>
+    <string name="viewer_export_srt">Export SRT</string>
+    <string name="viewer_export_vtt">Export VTT</string>
+    <string name="viewer_all_metadata">All Metadata</string>
+    <string name="viewer_metadata_edit_hint">Tap a field to change it. Leave it empty to remove it.</string>
+    <string name="viewer_show">Show</string>
+    <string name="viewer_nothing_readable">Nothing readable in this file</string>
+    <!-- After the local time when the photo was taken in another time zone, e.g. "3:40 PM your time". -->
+    <string name="viewer_your_time">%1$s your time</string>
+    <string name="viewer_adjust">Adjust</string>
+    <string name="viewer_camera">Camera</string>
+    <string name="viewer_camera_front">Front camera</string>
+    <string name="viewer_camera_ultra_wide">Ultra-wide</string>
+    <string name="viewer_camera_wide">Wide</string>
+    <string name="viewer_camera_telephoto">Telephoto</string>
+    <string name="viewer_megapixels">%1$d MP</string>
+    <string name="viewer_bit_depth">%1$d-bit</string>
+    <string name="viewer_motion_photo">Motion Photo</string>
+    <string name="viewer_how_made">How this was made</string>
+    <string name="viewer_content_credentials">Content Credentials</string>
+    <string name="viewer_ai_made">Made with AI</string>
+    <string name="viewer_ai_edited">Edited with AI tools</string>
+    <string name="viewer_ai_other_edits">Edited with non-AI tools</string>
+    <string name="viewer_info_by">Info by %1$s</string>
+    <string name="viewer_ai_generated">AI generated</string>
+    <string name="viewer_ai_edited_short">Edited with AI</string>
+    <string name="viewer_slow_motion">Slow motion · %1$d fps</string>
+    <string name="viewer_audio">Audio: %1$s</string>
+    <string name="viewer_audio_mono">Mono</string>
+    <string name="viewer_audio_stereo">Stereo</string>
+    <plurals name="viewer_audio_channels">
+        <item quantity="one">%d channel</item>
+        <item quantity="other">%d channels</item>
+    </plurals>
+    <string name="viewer_location">Location</string>
+    <string name="viewer_open_in_maps">Open in Maps</string>
+    <!-- Which way the camera faced, e.g. "Facing NE". -->
+    <string name="viewer_facing">Facing %1$s</string>
+    <!-- Compass points, also used for coordinates (N/S latitude, E/W longitude). -->
+    <string name="viewer_compass_n">N</string>
+    <string name="viewer_compass_ne">NE</string>
+    <string name="viewer_compass_e">E</string>
+    <string name="viewer_compass_se">SE</string>
+    <string name="viewer_compass_s">S</string>
+    <string name="viewer_compass_sw">SW</string>
+    <string name="viewer_compass_w">W</string>
+    <string name="viewer_compass_nw">NW</string>
+    <string name="viewer_internal_storage">Internal storage</string>
+    <!-- Where the file came from, e.g. "From WhatsApp". -->
+    <string name="viewer_from">From %1$s</string>
+    <string name="viewer_added">Added %1$s</string>
+    <string name="viewer_modified">Modified %1$s</string>
+    <string name="viewer_flash">Flash</string>
+    <string name="viewer_manual_wb">Manual WB</string>
+    <string name="viewer_video">Video</string>
+    <string name="viewer_photo">Photo</string>
+    <!-- A video's container, e.g. "MP4 video". -->
+    <string name="viewer_format_video">%1$s video</string>
+
+    <!-- Set as Wallpaper -->
+    <string name="viewer_wallpaper_hint">Drag and pinch to frame it</string>
+    <string name="viewer_wallpaper_home">Home Screen</string>
+    <string name="viewer_wallpaper_lock">Lock Screen</string>
+    <string name="viewer_wallpaper_both">Both</string>
+    <string name="viewer_wallpaper_set_home">Wallpaper set on the home screen</string>
+    <string name="viewer_wallpaper_set_lock">Wallpaper set on the lock screen</string>
+    <string name="viewer_wallpaper_set_both">Wallpaper set on both screens</string>
+    <string name="settings_accent_preset">Colour %1$d</string>
+    <string name="search_person_unnamed">Unnamed person</string>
+    <string name="viewer_caption_edit">Caption: %1$s. Edit</string>
+    <string name="wallpaper_preview">Preview</string>
+    <string name="wallpaper_set">Set wallpaper</string>
+    <string name="wallpaper_lock">Lock screen</string>
+    <string name="wallpaper_home">Home screen</string>
+    <string name="viewer_wallpaper_failed">Couldn\'t set the wallpaper</string>
+
+    <!-- Map -->
+    <string name="viewer_map">Map</string>
+
+    <!-- Components: dialogs and menus -->
+    <string name="components_adjust_date_title">Adjust Date &amp; Time</string>
+    <!-- The photo's current date and time. -->
+    <string name="components_adjust_date_original">Original: %1$s</string>
+    <!-- Shown only when adjusting more than one item. -->
+    <plurals name="components_adjust_date_many">
+        <item quantity="one">This sets the earliest of the %d item; the others move by the same amount, keeping their order.</item>
+        <item quantity="other">This sets the earliest of the %d items; the others move by the same amount, keeping their order.</item>
+    </plurals>
+    <string name="components_adjust">Adjust</string>
+    <string name="components_selected">Selected</string>
+
+    <!-- ===== First setup, Hidden and the lock screen ===== -->
+    <!-- Activities -->
+    <string name="app_cant_open_file">Capiqlo can\'t open this file.</string>
+
+    <!-- Appearance choices (Theme.kt) -->
+    <string name="app_appearance_system">Match Phone</string>
+    <string name="app_appearance_light">Light</string>
+    <string name="app_appearance_dark">Dark</string>
+    <string name="main_photos">Photos</string>
+    <!-- Indexing status on the Photos page (Material style): a chip, and the panel it opens. -->
+    <string name="index_collapse">Hide indexing status</string>
+    <string name="index_chip_done">Up to date</string>
+    <string name="index_chip_paused">Paused · %1$d to index</string>
+    <string name="index_title_paused">Indexing paused</string>
+    <string name="index_resume">Resume</string>
+    <plurals name="index_chip_left">
+        <item quantity="one">%1$,d to index</item>
+        <item quantity="other">%1$,d to index</item>
+    </plurals>
+    <string name="index_title_done">Everything is indexed</string>
+    <plurals name="index_title_left">
+        <item quantity="one">Indexing %1$,d item</item>
+        <item quantity="other">Indexing %1$,d items</item>
+    </plurals>
+    <string name="index_search">Search</string>
+    <string name="index_text">Text in photos</string>
+    <string name="index_faces">Faces</string>
+    <string name="index_note_done">New photos and videos are added as they arrive.</string>
+    <string name="index_note_left">Capiqlo works through the rest while the phone charges, or in the hours you\'ve set.</string>
+    <string name="viewer_add_to">Add to</string>
+    <string name="collections_view_all">View all</string>
+    <string name="collections_places">Places</string>
+    <string name="collections_places_soon">Places are on the way</string>
+    <string name="collections_places_soon_detail">Your photos by where they were taken, and a map of them all, in a later version.</string>
+    <string name="collections_documents">Documents</string>
+    <string name="collections_other">Other collections</string>
+    <string name="collections_doc_documents">Documents</string>
+    <string name="collections_doc_receipts">Receipts</string>
+    <string name="collections_doc_tickets">Tickets</string>
+    <string name="collections_doc_identity">Identity</string>
+    <string name="collections_doc_books">Books</string>
+    <string name="collections_doc_notes">Notes</string>
+    <plurals name="collections_doc_count">
+        <item quantity="one">%1$,d item</item>
+        <item quantity="other">%1$,d items</item>
+    </plurals>
+    <string name="app_style_capiqlo">Capiqlo</string>
+    <string name="app_style_material">Material 3 Expressive</string>
+    <string name="app_palette_tonal">Tonal</string>
+    <string name="app_palette_vibrant">Vibrant</string>
+    <string name="app_palette_expressive">Expressive</string>
+    <string name="app_palette_fruit_salad">Fruit Salad</string>
+    <string name="app_palette_rainbow">Rainbow</string>
+    <string name="app_palette_monochrome">Monochrome</string>
+
+    <!-- Onboarding: welcome -->
+    <string name="onboarding_tagline">Your photos, smarter.\nAnd they never leave your phone.</string>
+    <string name="onboarding_credit">Sayed Tahmid Sajid</string>
+    <string name="onboarding_no_account">No account</string>
+    <string name="onboarding_no_account_detail">Nothing to sign up for, nothing to sign in to</string>
+    <string name="onboarding_no_cloud">No cloud</string>
+    <string name="onboarding_no_cloud_detail">Search, faces and text are worked out on this phone</string>
+    <string name="onboarding_no_google">No Google</string>
+    <string name="onboarding_no_google_detail">No ads, no tracking, no Play Services</string>
+    <string name="onboarding_get_started">Get Started</string>
+
+    <!-- Onboarding: photo access -->
+    <string name="onboarding_photos_title">Your Photos</string>
+    <string name="onboarding_photos_subtitle">Capiqlo shows the photos and videos already on your phone. Nothing is uploaded.</string>
+    <string name="onboarding_photos_videos">Photos and Videos</string>
+    <string name="onboarding_photos_videos_detail">Needed to show your library</string>
+    <string name="onboarding_optional">Optional</string>
+    <string name="onboarding_location">Location in Photos</string>
+    <string name="onboarding_location_detail">Reads where each photo was taken, for maps. Not your phone’s location</string>
+    <string name="onboarding_location_blocked">Off: Android won’t ask again</string>
+    <string name="onboarding_all_files">All Files</string>
+    <string name="onboarding_all_files_detail">Manage folders and hidden files, like Fossify</string>
+    <string name="onboarding_media_management">Media Management</string>
+    <string name="onboarding_media_management_detail">Delete and favourite without asking each time</string>
+    <string name="onboarding_unrestricted_battery">Unrestricted Battery</string>
+    <string name="onboarding_unrestricted_battery_detail">Keep indexing after you leave Capiqlo</string>
+    <string name="onboarding_allow_access">Allow Access</string>
+
+    <!-- Onboarding: appearance -->
+    <string name="onboarding_look_title">Appearance</string>
+    <string name="onboarding_look_subtitle">Pick how Capiqlo looks. You can change it any time in Settings.</string>
+    <string name="onboarding_theme">Theme</string>
+    <string name="onboarding_theme_detail">Follow your phone, or always light or dark</string>
+    <string name="onboarding_style_capiqlo_detail">Capiqlo\'s own look</string>
+    <string name="onboarding_style_material_detail">Android\'s design language, in your wallpaper\'s colours</string>
+    <string name="onboarding_liquid_glass">Liquid Glass</string>
+    <string name="onboarding_liquid_glass_detail">Buttons, bars and menus made of glass. Off, they\'re solid</string>
+    <string name="onboarding_reduce_blur">Reduce Blur</string>
+    <string name="onboarding_reduce_blur_detail">Clearer glass with less blur, lighter on the GPU</string>
+
+    <!-- Onboarding: Smart Features -->
+    <string name="onboarding_smart_title">Smart Features</string>
+    <!-- Shown on phones with little memory or 32-bit Android, in onboarding and in Settings → Smart Features. -->
+    <string name="device_slow_title">This phone is below what Capiqlo is built for</string>
+    <string name="onboarding_slow_detail">Smart features are made for recent phones with 6 GB of memory or more. Here they would be slow and can warm the phone, so they start off. Turn on only what you want.</string>
+    <string name="smart_slow_detail">Smart features can be slow here and can warm the phone. The Fast search model is much lighter than Accurate.</string>
+    <string name="smart_slow_use_fast">Switch to Fast</string>
+    <string name="onboarding_smart_subtitle">Find photos by what\'s in them, the words in them, and who\'s in them. The models download once, in the background.</string>
+    <string name="onboarding_smart_search">Smart Search</string>
+    <string name="onboarding_smart_search_detail">“cat on a sofa”, “sunset at the beach” · %1$s</string>
+    <string name="onboarding_tier_accurate">Accurate</string>
+    <string name="onboarding_tier_fast">Fast</string>
+    <string name="onboarding_tier_recommended">%1$s · Recommended</string>
+    <string name="onboarding_text">Text in Photos</string>
+    <string name="onboarding_text_detail">Search the words in screenshots and videos · %1$s</string>
+    <string name="onboarding_faces">Faces</string>
+    <string name="onboarding_faces_detail">Group photos by person · %1$s</string>
+    <string name="onboarding_subtitles">Subtitles</string>
+    <string name="onboarding_subtitles_detail">Make subtitles for videos with CC · %1$s</string>
+    <string name="onboarding_wifi_only">Download on Wi-Fi Only</string>
+    <string name="onboarding_wifi_only_detail">Waits for Wi-Fi before downloading</string>
+    <string name="onboarding_download_from_detail">Use the mirror if Hugging Face is blocked or slow where you are.</string>
+    <string name="onboarding_download_source">Downloaded from Hugging Face. Your photos are never uploaded; everything runs on this phone.</string>
+    <string name="onboarding_download_button">Download in Background · %1$s</string>
+    <string name="onboarding_megabytes">%1$,d MB</string>
+
+    <!-- Onboarding: when to index -->
+    <string name="onboarding_schedule_title">When to Index</string>
+    <string name="onboarding_schedule_subtitle">Capiqlo looks through your photos once, in the background. Pick when.</string>
+    <string name="onboarding_while_charging">While Charging</string>
+    <string name="onboarding_while_charging_detail">Whenever your phone is plugged in</string>
+    <string name="onboarding_overnight">Overnight</string>
+    <string name="onboarding_overnight_detail">1:00 – 7:00 AM, plugged in or not. Change the hours in Settings</string>
+
+    <!-- Onboarding: done -->
+    <string name="onboarding_done_title">You\'re All Set</string>
+    <string name="onboarding_done_downloading">Smart Features download in the background.\nYou\'ll see their progress in your notifications.</string>
+    <string name="onboarding_done_later">Turn on Smart Features any time in Settings.</string>
+    <string name="onboarding_lets_go">Let\'s Go</string>
+
+    <!-- Hidden: screen -->
+    <string name="hidden_name">Hidden</string>
+    <string name="hidden_unlocking_vault">Unlocking your vault…</string>
+    <string name="hidden_unlocking_vault_detail">Your files are safe; they\'re just encrypted.</string>
+    <string name="hidden_scanning">Looking for hidden photos…</string>
+    <string name="hidden_empty">Nothing hidden yet.\nUse ⋯ → Hide or Hide Folder on any photo.</string>
+    <string name="hidden_folder_count">Hidden folder · %1$d</string>
+    <plurals name="hidden_file_count">
+        <item quantity="one">%1$d hidden file</item>
+        <item quantity="other">%1$d hidden files</item>
+    </plurals>
+
+    <!-- Hidden: lock types and their stand-ins -->
+    <string name="hidden_lock_pin">PIN</string>
+    <string name="hidden_lock_pattern">Pattern</string>
+    <string name="hidden_lock_password">Password</string>
+
+    <!-- Hidden: system prompts -->
+    <string name="hidden_unlock_named">Unlock %1$s</string>
+    <string name="hidden_reset_lock_title">Reset Hidden lock</string>
+    <string name="hidden_reset_lock_subtitle">Confirm it\'s you with your phone\'s screen lock</string>
+    <string name="hidden_use_lock">Use %1$s</string>
+
+    <!-- Hidden: lock screen -->
+    <string name="hidden_too_many_tries">Too many tries. Wait %1$d s.</string>
+    <string name="hidden_too_many_tries_minutes">Too many tries. Wait %1$d min.</string>
+    <string name="hidden_pin_rule">Use 4 to 8 digits</string>
+    <string name="hidden_pattern_rule">Connect at least 4 dots</string>
+    <string name="hidden_password_rule">Use at least 4 characters</string>
+    <string name="hidden_mismatch">That didn\'t match. Try again.</string>
+    <string name="hidden_unlock">Unlock</string>
+    <string name="hidden_new_lock">New Lock</string>
+    <string name="hidden_lock_hidden">Lock Hidden</string>
+    <string name="hidden_choose_subtitle">Choose how to lock your hidden photos. This is separate from your phone\'s lock.</string>
+    <string name="hidden_enter_current">Enter your current lock first</string>
+    <string name="hidden_confirm_you">Confirm it\'s you</string>
+    <string name="hidden_is_locked">%1$s is locked</string>
+    <string name="hidden_create_pin">Create a PIN</string>
+    <string name="hidden_pin_length">4 to 8 digits</string>
+    <string name="hidden_draw_pattern">Draw a Pattern</string>
+    <string name="hidden_create_password">Create a Password</string>
+    <string name="hidden_password_length">At least 4 characters</string>
+    <string name="hidden_confirm_type">Confirm %1$s</string>
+    <string name="hidden_enter_again">Enter it once more</string>
+    <string name="hidden_biometrics_title">Use Fingerprint or Face?</string>
+    <string name="hidden_pin_hint">Numbers only, 4 to 8 digits</string>
+    <string name="hidden_pattern_hint">Connect dots on a 3 × 3 grid</string>
+    <string name="hidden_password_hint">Letters, numbers and symbols</string>
+    <string name="hidden_use_biometrics">Use Fingerprint or Face</string>
+
+    <!-- Hidden: moving into or out of the vault -->
+    <string name="hidden_vault_percent">%1$d%%</string>
+    <string name="hidden_vault_getting_ready">Getting ready…</string>
+    <string name="hidden_vault_opening">Opening the vault…</string>
+    <string name="hidden_vault_encrypting">Encrypting %1$d of %2$d</string>
+    <string name="hidden_vault_decrypting">Decrypting %1$d of %2$d</string>
+    <string name="hidden_vault_bytes">%1$s of %2$s</string>
+    <string name="hidden_vault_bytes_time">%1$s · %2$s</string>
+    <string name="hidden_vault_almost_done">almost done</string>
+    <string name="hidden_vault_seconds_left">about %1$d s left</string>
+    <string name="hidden_vault_minutes_left">about %1$d min left</string>
+    <string name="hidden_vault_hours_left">about %1$d h %2$d min left</string>
+    <string name="hidden_vault_encrypt_note">Each file is checked after encrypting, before its original is removed. Keep Capiqlo open.</string>
+    <string name="hidden_vault_decrypt_note">Files go back exactly where they were, still hidden. Keep Capiqlo open.</string>
+
+    <!-- Hidden: whole sentences per lock type (see sentence() in HiddenLockScreen.kt) -->
+    <string name="hidden_wrong_pin">Wrong PIN</string>
+    <string name="hidden_wrong_pattern">Wrong Pattern</string>
+    <string name="hidden_wrong_password">Wrong Password</string>
+    <string name="hidden_wrong_entry">Wrong entry</string>
+    <string name="hidden_forgot_pin">Forgot PIN?</string>
+    <string name="hidden_forgot_pattern">Forgot Pattern?</string>
+    <string name="hidden_forgot_password">Forgot Password?</string>
+    <string name="hidden_forgot_it">Forgot it?</string>
+    <string name="hidden_enter_pin">Enter PIN</string>
+    <string name="hidden_enter_pattern">Enter Pattern</string>
+    <string name="hidden_enter_password">Enter Password</string>
+    <string name="hidden_biometrics_subtitle_pin">Unlock Hidden faster. Your PIN still works too.</string>
+    <string name="hidden_biometrics_subtitle_pattern">Unlock Hidden faster. Your Pattern still works too.</string>
+    <string name="hidden_biometrics_subtitle_password">Unlock Hidden faster. Your Password still works too.</string>
+    <string name="hidden_biometrics_subtitle_lock">Unlock Hidden faster. Your lock still works too.</string>
+
+    <!-- ===== Labels from the data layer: menus, options, album names, sources ===== -->
+    <!-- Storage -->
+    <string name="data_internal_storage">Internal storage</string>
+
+    <!-- Share, clipboard and print -->
+    <string name="data_photo">Photo</string>
+
+    <!-- Details → All Metadata: one row per video stream -->
+    <string name="data_metadata_track">Track %1$d</string>
+
+    <!-- Software update -->
+    <string name="data_update_install_failed">The update couldn\'t be installed</string>
+
+    <!-- Settings options (CapiqloPrefs) -->
+    <string name="data_hdr_match">Match Brightness</string>
+    <string name="data_hdr_full">Full HDR</string>
+    <string name="data_size_small">Small</string>
+    <string name="data_size_medium">Medium</string>
+    <string name="data_size_large">Large</string>
+    <string name="data_detail_high">High</string>
+    <string name="data_detail_low">Low</string>
+
+    <!-- Library order and filter (the ≡ menu) -->
+    <string name="data_sort_date">Date</string>
+    <string name="data_sort_name">Name</string>
+    <string name="data_sort_size">Size</string>
+    <string name="data_sort_oldest">Oldest First</string>
+    <string name="data_sort_newest">Newest First</string>
+    <string name="data_sort_a_z">A to Z</string>
+    <string name="data_sort_z_a">Z to A</string>
+    <string name="data_sort_smallest">Smallest First</string>
+    <string name="data_sort_largest">Largest First</string>
+    <string name="data_sort_most">Most First</string>
+    <string name="data_sort_fewest">Fewest First</string>
+    <string name="data_filter_all">All Items</string>
+    <string name="data_filter_photos">Photos</string>
+    <string name="data_filter_videos">Videos</string>
+    <string name="data_filter_favorites">Favorites</string>
+    <string name="data_filter_screenshots">Screenshots</string>
+    <string name="data_empty_all">No photos or videos</string>
+    <string name="data_empty_photos">No camera photos</string>
+    <string name="data_empty_videos">No videos</string>
+    <string name="data_empty_favorites">No favorites</string>
+    <string name="data_empty_screenshots">No screenshots</string>
+
+    <!-- Albums -->
+    <string name="data_album_sort_recent">Recent</string>
+    <string name="data_album_sort_count">Most Items</string>
+    <string name="data_recently_deleted">Recently Deleted</string>
+    <string name="data_hidden">Hidden</string>
+
+    <!-- Resize / Convert -->
+    <string name="data_export_original">Original</string>
+    <string name="data_export_same">Same as Original</string>
+    <string name="data_export_4k" translatable="false">4K</string>
+    <string name="data_export_1080p" translatable="false">1080p</string>
+    <string name="data_export_720p" translatable="false">720p</string>
+    <string name="data_export_50" translatable="false">50%</string>
+    <string name="data_export_25" translatable="false">25%</string>
+    <string name="data_export_jpeg" translatable="false">JPEG</string>
+    <string name="data_export_png" translatable="false">PNG</string>
+    <string name="data_export_webp" translatable="false">WebP</string>
+
+    <!-- Where a photo came from (details sheet: "From …"); app names stay in code -->
+    <string name="data_source_screenshot">Screenshot</string>
+    <string name="data_source_screenshot_of">Screenshot of %1$s</string>
+    <string name="data_source_screen_recording">Screen recording</string>
+    <string name="data_source_camera">Camera</string>
+    <string name="data_source_downloads">Downloads</string>
+    <string name="smart_runs_on">Runs On</string>
+    <string name="smart_faces_quality">Recognition</string>
+    <string name="smart_faces_no_npu">No compatible NPU detected. Accurate needs a supported Snapdragon NPU.</string>
+    <string name="main_faces_upgrade_title">Better Face Recognition</string>
+    <string name="main_faces_upgrade_message">Your phone’s NPU can run a much more accurate face model (%1$s). Capiqlo downloads it on Wi-Fi and looks at your faces again: people you named stay, and the rest are grouped anew.</string>
+    <string name="main_faces_upgrade_confirm">Update</string>
+    <string name="main_faces_upgrade_later">Not Now</string>
+    <string name="smart_runs_on_npu">NPU · %1$s</string>
+    <string name="smart_runs_on_gpu">GPU</string>
+    <string name="smart_runs_on_cpu">CPU</string>
+    <string name="smart_runs_on_npu_ready">The NPU version is on this phone: new photos are indexed on the NPU.</string>
+    <string name="smart_runs_on_npu_waiting">The NPU version for this phone downloads on Wi-Fi while Capiqlo is open.</string>
+    <string name="smart_runs_on_needs_accurate">This phone\'s NPU runs the Accurate model only.</string>
+    <string name="smart_runs_on_npu_failed">The NPU didn\'t pass Capiqlo\'s check, so it isn\'t used: %1$s. Capiqlo tries again after an update.</string>
+    <string name="settings_group_info">About %1$s</string>
+    <!-- Photo Reminders (Developer Options) -->
+    <string name="reminder_menu">Remind Me of This…</string>
+    <string name="reminder_dialog_title">Remind Me</string>
+    <plurals name="reminder_dialog_items">
+        <item quantity="one">%d photo</item>
+        <item quantity="other">%d photos</item>
+    </plurals>
+    <string name="reminder_note_hint">Description</string>
+    <string name="reminder_set">Set</string>
+    <string name="reminder_in_past">Choose a time in the future.</string>
+    <string name="reminder_not_exact">Android may send this reminder a few minutes late. To send it on time, allow Alarms &amp; Reminders for Capiqlo.</string>
+    <string name="reminder_saved">Reminder set for %1$s</string>
+    <string name="reminder_notifications_off">Reminder set, but Capiqlo can\'t show notifications. Allow them in App Info.</string>
+    <string name="reminder_photo_gone">This photo is no longer in your library.</string>
+    <string name="reminder_channel">Photo reminders</string>
+    <string name="reminder_channel_description">Reminders you set on photos</string>
+    <plurals name="reminder_title">
+        <item quantity="one">Remember this photo</item>
+        <item quantity="other">Remember these %d photos</item>
+    </plurals>
+    <string name="settings_photo_reminders">Photo Reminders</string>
+    <string name="settings_photo_reminders_footer">Adds Remind Me of This… to the ⋯ menu in the viewer and to the menu for selected photos. At the time you set, Capiqlo sends a notification with the photo and your description.</string>
+    <string name="settings_kw_photo_reminders">remind reminder notification alarm photo developer</string>
+    <string name="settings_reminders_waiting">Waiting Reminders</string>
+    <string name="settings_reminders_waiting_footer">Tap a reminder to cancel it.</string>
+    <string name="settings_reminder_no_note">No description</string>
+    <string name="settings_reminder_cancel_title">Cancel This Reminder?</string>
+    <string name="settings_reminder_cancel">Cancel Reminder</string>
+    <!-- A wide window's album or person page: the column beside the grid. -->
+    <plurals name="cover_side_items">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <string name="cover_side_since">since %1$s</string>
+    <string name="cover_side_rename">Rename</string>
+    <string name="cover_side_add_name">Add Name</string>
+    <string name="cover_side_merge">Merge…</string>
+    <string name="cover_side_often_with">Often With</string>
+    <string name="cover_side_people_in_it">People in It</string>
+    <!-- Keyboard shortcuts (a tablet's keyboard): Android's list of them, Meta + /. -->
+    <string name="keys_group_anywhere">Anywhere</string>
+    <string name="keys_group_viewer">Viewer</string>
+    <string name="keys_group_grid">Photo Grids</string>
+    <string name="keys_search">Search</string>
+    <string name="keys_library">Library</string>
+    <string name="keys_collections">Collections</string>
+    <string name="keys_settings">Settings</string>
+    <string name="keys_back">Go Back</string>
+    <string name="keys_previous">Previous Photo</string>
+    <string name="keys_next">Next Photo</string>
+    <string name="keys_play">Play or Pause</string>
+    <string name="keys_details">Details</string>
+    <string name="keys_favorite">Favourite</string>
+    <string name="keys_delete">Delete</string>
+    <string name="keys_zoom_in">Zoom In</string>
+    <string name="keys_zoom_out">Zoom Out</string>
+    <string name="keys_zoom_fit">Fit to Screen</string>
+    <string name="keys_edit">Edit</string>
+    <string name="keys_copy">Copy Photo</string>
+    <string name="keys_move">Move Between Photos</string>
+    <string name="keys_open">Open</string>
+    <string name="keys_select_range">Select a Range</string>
+    <string name="keys_select_all">Select All</string>
+    <string name="keys_more_columns">More Columns</string>
+    <string name="keys_fewer_columns">Fewer Columns</string>
+</resources>

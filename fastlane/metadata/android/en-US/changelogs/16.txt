@@ -1,0 +1,1 @@
+Beta. New: Capiqlo Backup (a folder, WebDAV, S3, SFTP or SMB, with optional encryption), layouts for tablets, foldables and desktop mode, keyboard shortcuts, and an Update Channel setting.
